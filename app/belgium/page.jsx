@@ -1,8 +1,8 @@
-import FinlandClient from "./FinlandClient";
+import BelgiumClient from "./BelgiumClient";
 
 export const metadata = {
-  title: "Study in Finland for Indian Students | Benefits & Career",
-  description: "Explore the benefits of studying in Finland for Indian students. Discover top universities, quality education, affordable living, scholarships and global career opportunities.",
+  title: "Study in Belgium for Indian Students | Benefits & Career",
+  description: "Explore the benefits of studying in Belgium for Indian students. Discover top universities, quality education, affordable living, scholarships and global career opportunities.",
   keywords: [
     "study in Finland",
     "study in Finland for Indian students",
@@ -20,7 +20,7 @@ export const metadata = {
     "career opportunities in Finland"
   ],
   alternates: {
-    canonical: "https://www.studyinfinland.in/finland"
+    canonical: "https://www.studyinbelgium.in/belgium"
   },
     robots: {
     index: true,
@@ -32,14 +32,14 @@ export const metadata = {
       "Study in Finland for Indian Students | Benefits & Career",
     description:
       "Explore the benefits of studying in Finland for Indian students. Discover top universities, quality education, affordable living, scholarships and global career opportunities.",
-    url: "https://www.studyinfinland.in/finland/",
-    siteName: "Study in Finland",
+    url: "https://www.studyinbelgium.in/belgium/",
+    siteName: "Study in Belgium",
     images: [
       {
-        url: "https://www.studyinfinland.in/images/logos/logo.png",
+        url: "https://www.studyinbelgium.in/images/logos/logo.png",
         width: 1200,
         height: 630,
-        alt: "Study in Finland",
+        alt: "Study in Belgium",
       },
     ]
    },
@@ -50,7 +50,7 @@ export const metadata = {
     description:
       "Explore the benefits of studying in Finland for Indian students. Discover top universities, quality education, affordable living, scholarships and global career opportunities.",
     images: [
-      "https://www.studyinfinland.in/images/logos/logo.png",
+      "https://www.studyinbelgium.in/images/logos/logo.png",
     ],
   },
 }
@@ -62,18 +62,18 @@ export default function Home() {
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://www.studyinfinland.in/#organization",
-        "name": "Study in Finland",
-        "url": "https://www.studyinfinland.in/",
+        "@id": "https://www.studyinbelgium.in/#organization",
+        "name": "Study in Belgium",
+        "url": "https://www.studyinbelgium.in/",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.studyinfinland.in/images/logos/logo.png"
+          "url": "https://www.studyinbelgium.in/images/logos/logo.png"
         }
       },
       {
         "@type": "WebPage",
-        "@id": "https://www.studyinfinland.in/finland/#webpage",
-        "url": "https://www.studyinfinland.in/finland/",
+        "@id": "https://www.studyinbelgium.in/belgium/#webpage",
+        "url": "https://www.studyinbelgium.in/belgium/",
         "name":
           "Study in Finland for Indian Students | Benefits & Career",
         "description":
@@ -88,13 +88,13 @@ export default function Home() {
             "@type": "ListItem",
             position: 1,
             name: "Home",
-            item: "https://www.studyinfinland.in",
+            item: "https://www.studyinbelgium.in",
           },
           {
             "@type": "ListItem",
             position: 2,
             name: "Finland",
-            item: "https://www.studyinfinland.in/finland",
+            item: "https://www.studyinbelgium.in/belgium",
           },
         ],
       },
@@ -104,7 +104,7 @@ export default function Home() {
 
   return (
     <>
-     <FinlandClient />
+     <BelgiumClient />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

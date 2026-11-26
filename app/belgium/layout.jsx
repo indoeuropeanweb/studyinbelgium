@@ -5,27 +5,27 @@ import Sidebar from '../components/Sidebar';
 const menuItems = [
   {
     name: "State",
-    href: "/finland/state"
+    href: "/belgium/state"
   },
   {
     heading: "Nature and Climate",
-    href: "/finland/nature-and-climate"
+    href: "/belgium/nature-and-climate"
   },
   {
     heading: "Economy",
-    href: "/finland/economy"
+    href: "/belgium/economy"
   },
   {
     heading: "Culture",
-    href: "/finland/culture"
+    href: "/belgium/culture"
   },
   {
     heading: "Life-style and Character",
-    href: "/finland/life-style-and-character"
+    href: "/belgium/life-style-and-character"
   },
   {
     heading: "Language",
-    href: "/finland/language"
+    href: "/belgium/language"
   }
 ];
 
