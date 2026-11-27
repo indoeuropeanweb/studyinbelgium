@@ -43,7 +43,7 @@ const LithuaniaClient = () => {
                           Science, Healthcare, and Social Sciences, students can choose programmes that match
                           their interests and career ambitions.</li>
                       </ul>
-                   <Image className="h-auto w-auto rounded-md" src="/images/finland/study-in-finland.webp" width={300} height={500} alt="study abroad lithuania" />
+                   <Image className="h-auto w-auto rounded-md" src="/images/belgium/study-in-belgium.webp" width={300} height={500} alt="study abroad belgium" />
                  </div>
                  <div className=''>
                   <ul className='mt-3 space-y-3'>

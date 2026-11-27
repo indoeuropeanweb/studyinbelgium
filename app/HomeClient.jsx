@@ -87,7 +87,7 @@ const HomeClient = () => {
           </div>
           <div className="relative">
             <div className="">
-               <Image className="w-full h-50 md:h-auto" width={360} height={60} src={'/images/home/masters.webp'} alt="bachelors in finland" />
+               <Image className="w-full h-50 md:h-auto" width={360} height={60} src={'/images/home/masters.webp'} alt="Masters in finland" />
                <div className="relative z-3 flex justify-center items-center flex-col gap-5 px-4 py-6">
                <h4 className="text-primary text-lg md:text-2xl font-aino">Master's</h4>
                <p className="text-primary text-sm md:text-md text-center">Advance your academic and professional journey with Master's programmes in Belgium. Choose from specialised courses, research opportunities, and industry-oriented learning across various disciplines.</p>
@@ -98,7 +98,7 @@ const HomeClient = () => {
           </div>
           <div className="relative">
             <div className="">
-               <Image className="w-full h-50 md:h-auto" width={360} height={60} src={'/images/home/doctoral.webp'} alt="bachelors in finland" />
+               <Image className="w-full h-50 md:h-auto" width={360} height={60} src={'/images/home/phd.webp'} alt="PhD in finland" />
                <div className="relative z-3 flex justify-center items-center flex-col gap-5 px-4 py-6">
                <h4 className="text-white text-lg md:text-2xl font-aino">PhD</h4>
                <p className="text-white text-sm md:text-md text-center">Take your academic interests further through doctoral programmes in Belgium. Access research-focused education, experienced faculty, and opportunities to contribute to international academic and scientific developments.</p>
@@ -109,7 +109,7 @@ const HomeClient = () => {
           </div>
           <div className="relative">
             <div>
-               <Image className="w-full h-50 md:h-auto lg:max-h-47" width={360} height={60} src={'/images/home/short-courses.webp'} alt="bachelors in lithuania" />
+               <Image className="w-full h-50 md:h-auto lg:max-h-47" width={360} height={60} src={'/images/home/programmes.webp'} alt="programmes in lithuania" />
                <div className="relative z-3 flex justify-center items-center flex-col gap-5 px-4 py-6">
                <h4 className="text-primary text-lg md:text-2xl font-aino">All Programmes</h4>
                <p className="text-primary text-sm md:text-md text-center">Discover a wide selection of study programmes in Belgium, including undergraduate, postgraduate, doctoral, and specialised courses designed to match your academic interests and career ambitions.</p>

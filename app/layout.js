@@ -29,7 +29,7 @@ const ainoFont = localFont({
 })
 
 export const metadata = {
-  metadataBase: new URL('https://www.studyinfinland.in'),
+  metadataBase: new URL('https://www.studyinbelgium.in'),
 
   title:
     "Study in Finland Consultant | Expert Study Abroad Guidance",
@@ -51,11 +51,11 @@ export const metadata = {
   ],
 
   alternates: {
-    canonical: 'https://www.studyinfinland.in',
+    canonical: 'https://www.studyinbelgium.in',
   },
 
   icons: {
-    icon: '/favicon.ico',
+    icon: '/images/logos/favicon.png',
   },
 };
 

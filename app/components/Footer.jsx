@@ -8,8 +8,8 @@ const footer = () => {
         <div className='py-6 grid grid-cols-1 md:grid-cols-4 gap-5 px-6'>
           <div className='max-w-100 col-span-1'>
             <Link className='' href={'/'}>
-            {/* <Image className="" width={220} height={120} src='/images/logos/logo.png' alt="study in lithuania centre" /> */}
-            <h4 className="text-md lg:text-lg font-aino text-primary font-semibold">Belgium Higher<br /> Education Center</h4>
+            <Image className="" width={150} height={75} src='/images/logos/logo.png' alt="study in lithuania centre" />
+            {/* <h4 className="text-md lg:text-lg font-aino text-primary font-semibold">Belgium Higher<br /> Education Center</h4> */}
             </Link>
             <p className='mt-3'>With 20+ years of experience in study abroad consultancy, we offer online and offline counselling, IELTS coaching, and admission assistance to students planning their European education journey.</p>
             <div className='flex gap-5 mt-3'>
@@ -25,7 +25,7 @@ const footer = () => {
           <div className='lg:ms-16'>
             <h3 className='font-aino text-base md:text-lg text-primary'>Home</h3>
             <ul className='mt-3 space-y-3'>
-                <li className='text-md md:text-base hover:underline'><Link href={'/finland'}>Belgium</Link></li>
+                <li className='text-md md:text-base hover:underline'><Link href={'/belgium'}>Belgium</Link></li>
                 <li className='text-md md:text-base hover:underline'><Link href={'/study'}>Study</Link></li>
                 <li className='text-md md:text-base hover:underline'><Link href={'/living'}>Living</Link></li>
                 <li className='text-md md:text-base hover:underline'><Link href={'/student-ambassadors'}>Student Ambassador</Link></li>

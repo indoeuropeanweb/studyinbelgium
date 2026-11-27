@@ -123,7 +123,7 @@ const page = () => {
 
   return (
     <>
-      <Breadcrumb heading={'Nature &amp; Climate in Belgium – A Beautiful Mix of Green Landscapes and Changing Seasons'} />
+      <Breadcrumb heading={'Nature & Climate in Belgium – A Beautiful Mix of Green Landscapes and Changing Seasons'} />
       <div className='px-5 py-5'>
         <h2 className='text-2xl md:text-4xl font-aino'>Nature and Climate in Belgium</h2>
         <div className='grid grid-cols-1 md:grid-cols-2 gap-5'>
@@ -141,7 +141,7 @@ const page = () => {
           <br />
           For Indian students planning to study in Belgium, understanding the country's climate and natural surroundings can help them prepare for a comfortable stay and enjoy their student life.
         </p>
-        <Image className="rounded-md" width={400} height={200} src="/images/finland/nature-and-weather/nature-and-weather.webp" alt="nature and weather of finland"/>
+        <Image className="rounded-md" width={400} height={200} src="/images/belgium/nature-and-weather/nature-and-climate.webp" alt="nature and weather of belgium"/>
         </div>
         <div className='mt-10'>
           <h2 className='text-xl md:text-2xl font-roboto text-[#5d5b5b]'>Climate and Weather in Belgium</h2>

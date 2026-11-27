@@ -125,173 +125,171 @@ const page = () => {
 
   return (
     <>
-      <Breadcrumb heading={'Finland’s Economy: Innovation, Sustainability & Global Career Opportunities'} />
+      <Breadcrumb heading={"Belgium's Economy: A Strong European Market Full of Global Opportunities"} />
       <div className='px-5 py-5'>
-        <h2 className='text-2xl md:text-4xl font-aino'>Economy of Finland</h2>
+        <h2 className='text-2xl md:text-4xl font-aino'>Economy of Belgium</h2>
         <div className='grid grid-cols-1 md:grid-cols-2 gap-5'>
         <p className='text-md lg:text-base font-roboto mt-3 text-justify'>
-            Finland is one of Northern Europe's most advanced economies, recognised for its technological
-            innovation, high-quality education, sustainable development, and skilled workforce. As a
-            member of the European Union and Eurozone, Finland maintains strong economic connections
-            with international markets while supporting research, entrepreneurship, and modern industries.<br /><br />
-            For Indian students planning to study in Finland, understanding the country's economic
-            environment can help them explore future career possibilities, industry trends, and professional
-            development opportunities. Finland's focus on technology, education, and sustainability makes
-            it an attractive destination for students seeking international academic exposure.
+          Belgium has one of the well-developed and internationally connected economies in Europe.
+          Known for its strong industrial base, advanced infrastructure, international trade, and growing
+          service sector, the country plays an important role in the European and global business
+          environment.
+          <br />
+          <br />
+          As a member of the European Union and Eurozone, Belgium benefits from strong economic
+          connections with international markets. Its strategic location in Western Europe, along with
+          major business centres such as Brussels, Antwerp, and Ghent, makes it an important
+          destination for trade, investment, and industrial development.
+          <br />
+          <br />
+          For Indian students planning to study in Belgium, understanding the country's economy offers
+          valuable insights into its major industries, employment sectors, and potential career
+          opportunities after graduation.
         </p>
-        <Image className="rounded-md" width={320} height={320} src="/images/finland/economy/economy.webp" alt="Economy of finland"/>
+        <Image className="rounded-md" width={400} height={260} src="/images/belgium/economy/economy.webp" alt="Economy of belgium"/>
         </div>
         <div className='mt-10'>
-           <h2 className='text-xl md:text-2xl font-roboto font-semibold text-gray-500'>Overview of Finland's Economy</h2>
-           <p className='text-md lg:text-base font-roboto mt-4'>Finland has a highly developed, knowledge-based economy supported by advanced
-            technology, manufacturing, international trade, and professional services. The country places
-            considerable importance on research, digital transformation, environmental responsibility, and
-            workforce development.
+           <h2 className='text-xl md:text-2xl font-roboto font-semibold text-gray-500'>Overview of Belgium's Economy</h2>
+           <p className='text-md lg:text-base font-roboto mt-4'>Belgium has a diversified, modern market economy supported by services, manufacturing,
+            international trade, and industrial innovation. The services sector contributes the largest share
+            of economic activity, while manufacturing remains important in areas such as pharmaceuticals,
+            chemicals, food processing, and engineering.
             <br />
-            Major economic activities include information technology, telecommunications, engineering, forestry, clean energy, healthcare, and business services.
+            The country is also known for its well-connected transport infrastructure, international business
+            environment, and skilled workforce. Brussels serves as an important centre for European and
+            international institutions, while Antwerp is recognised for its port and global trade activities.
             <br />
-            Finland's strong education system also supports economic development by encouraging collaboration between universities, research institutions, and industries.
-            <br />
-            Students exploring higher education in Finland can benefit from an academic environment that emphasises practical learning, independent thinking, and industry-relevant skills.
+            Belgium's economy provides a strong foundation for businesses, research institutions, and
+            professionals across various industries.
             </p>
         </div>
         <div className='mt-8'>
-           <h2 className='text-xl lg:text-2xl font-roboto font-semibold text-gray-500'>Key Industries Driving Finland's Economy</h2>
+           <h2 className='text-xl lg:text-2xl font-roboto font-semibold text-gray-500'>Key Industries in Belgium</h2>
            <ul className='mt-5 space-y-2'>
             <li className=''>
               <h4 className='text-lg lg:text-xl font-roboto font-semibold text-gray-500'>Information Technology and Digital Innovation</h4>
-              <p className='text-md lg:text-base font-roboto mt-2'>Finland is internationally recognised for its contributions to telecommunications, software development, digital services, and emerging technologies.
+              <p className='text-md lg:text-base font-roboto mt-2'>Belgium's technology sector is developing across software development, cybersecurity, artificial
+                intelligence, data analytics, and digital services. Businesses are increasingly adopting digital
+                solutions to improve operations and develop innovative products.
               <br />
-              The country has an established technology ecosystem involving multinational businesses, research organisations, and innovative startups.  
-              <br />
-              Students pursuing computer science, artificial intelligence, cybersecurity, software engineering,
-              and data analytics can explore educational pathways connected to these industries.
+                Students pursuing Computer Science, Information Technology, Artificial Intelligence, and Data
+                Science can explore academic and professional opportunities related to these growing fields.
               </p>
             </li>
             <li className=''>
-              <h4 className='text-lg lg:text-xl font-roboto font-semibold text-gray-500'>Engineering and Advanced Manufacturing</h4>
+              <h4 className='text-lg lg:text-xl font-roboto font-semibold text-gray-500'>Pharmaceuticals and Chemical Industries</h4>
               <p className='text-md lg:text-base font-roboto mt-2'>
-                Engineering and manufacturing remain important pillars of Finland's economy. Industries such as machinery, electronics, industrial automation, maritime technology, and advanced manufacturing contribute to the country's international competitiveness.
+                The pharmaceutical and chemical industries are among Belgium's most important
+                manufacturing sectors. The country has a strong presence in pharmaceutical production,
+                biotechnology, medical research, chemical processing, and life sciences.
               <br />
-                Finland's emphasis on modern production methods and technological innovation makes
-                engineering an important academic field for international students.
+                Students interested in Biotechnology, Pharmacy, Chemistry, Biomedical Sciences, and related
+                disciplines can explore educational and research opportunities connected to these industries.
               </p>
             </li>
             <li className=''>
-              <h4 className='text-lg lg:text-xl font-roboto font-semibold text-gray-500'>Renewable Energy and Green Technology</h4>
+              <h4 className='text-lg lg:text-xl font-roboto font-semibold text-gray-500'>Manufacturing and Engineering</h4>
               <p className='text-md lg:text-base font-roboto mt-2'>
-                Sustainability plays a significant role in Finland's long-term economic development. The country
-                continues to invest in renewable energy, energy efficiency, circular economy solutions, and
-                environmentally responsible technologies.
+                Manufacturing continues to play an important role in Belgium's economy. Major industrial
+                activities include machinery, metal products, automotive components, food processing, and
+                advanced manufacturing.
               <br />
-                Students interested in environmental engineering, sustainable development, renewable energy,
-                and climate-related research can explore relevant academic programmes and industry
-                developments.
+                These industries create demand for specialised technical knowledge, engineering skills,
+                industrial management, and innovation.
               </p>
             </li>
             <li className=''>
-              <h4 className='text-lg lg:text-xl font-roboto font-semibold text-gray-500'>Forestry and Bioeconomy</h4>
+              <h4 className='text-lg lg:text-xl font-roboto font-semibold text-gray-500'>Logistics and International Trade</h4>
               <p className='text-md lg:text-base font-roboto mt-2'>
-                Forestry has historically been an important part of Finland's economy. Today, the sector
-                includes advanced wood processing, sustainable forest management, paper production, and
-                bio-based innovations.
+                Belgium's geographical location makes it an important gateway for European and international
+                trade. The Port of Antwerp-Bruges is one of Europe's major maritime trade hubs, supporting
+                shipping, transportation, warehousing, and supply chain activities.
               <br />
-                Finland's developing bioeconomy connects traditional natural resources with modern research
-                and sustainable industrial practices.
+                Students pursuing Logistics, Supply Chain Management, International Business, and
+                Transportation Management can explore career paths connected to this sector.
               </p>
             </li>
             <li className=''>
               <h4 className='text-lg lg:text-xl font-roboto font-semibold text-gray-500'>Healthcare and Life Sciences</h4>
               <p className='text-md lg:text-base font-roboto mt-2'>
-                Finland's healthcare and life sciences sectors benefit from medical research, digital health
-                technologies, pharmaceutical development, and healthcare innovation.
+                Belgium has a well-developed healthcare and life sciences sector supported by medical
+                institutions, pharmaceutical companies, research centres, and biotechnology organisations.
                 <br />
-                Students interested in nursing, public health, biotechnology, biomedical sciences, and health
-                technology can explore relevant study programmes.
-                <br />
-                 However, many healthcare professions require Finnish or Swedish language proficiency and professional licensing.
-              </p>
-            </li>
-            <li className=''>
-              <h4 className='text-lg lg:text-xl font-roboto font-semibold text-gray-500'>Business, Finance and International Services</h4>
-              <p className='text-md lg:text-base font-roboto mt-2'>
-                Finland also has established banking, financial technology, business consulting, logistics, and
-                international service industries.
-                <br />
-                Universities offer programmes in business administration, international business, finance,
-                economics, and supply chain management, helping students develop skills relevant to
-                international business environments.
+                This industry offers a broad professional environment for individuals interested in Healthcare
+                Management, Biotechnology, Medical Research, Pharmaceutical Sciences, and related fields.
               </p>
             </li>
            </ul>
         </div>
         <div className='mt-10'>
-           <h2 className='text-xl lg:text-2xl font-roboto font-semibold text-gray-500'>Employment Opportunities for International Students in Finland</h2>
-           <p className='mt-2 text-md lg:text-base font-roboto'>Finland's economy offers opportunities across several professional sectors, although
-            employment prospects depend on qualifications, practical experience, language proficiency, and
-            labour market conditions.
+           <h2 className='text-xl lg:text-2xl font-roboto font-semibold text-gray-500'>Employment Opportunities for Indian Students</h2>
+           <p className='mt-2 text-md lg:text-base font-roboto'>Belgium's diversified economy offers professional opportunities across various industries.
+            International students can gain practical exposure through internships, academic projects,
+            research activities, and eligible part-time employment while studying.
             <br />
-            Students studying in Finland may explore internships, university-industry projects, and permitted part-time employment to develop professional experience.
+            After graduation, eligible international students can explore employment opportunities according
+            to their qualifications, language abilities, professional experience, and applicable work and
+            residence requirements.
             </p>
-            <p className='text-md lg:text-lg font-roboto mt-3 font-semibold text-gray-500'>Some important career-related fields include:</p>
+            <p className='text-md lg:text-lg font-roboto mt-3 font-semibold text-gray-500'>Some popular employment sectors include:</p>
             <ul className='mt-2 space-y-2 list-disc ms-5'>
               <li className='text-md lg:text-base font-roboto'>Information Technology and Software Development</li>
-              <li className='text-md lg:text-base font-roboto'>Artificial Intelligence and Data Science</li>
-              <li className='text-md lg:text-base font-roboto'>Engineering and Industrial Technology</li>
-              <li className='text-md lg:text-base font-roboto'>Renewable Energy and Environmental Sciences</li>
-              <li className='text-md lg:text-base font-roboto'>Business Management and Finance</li>
-              <li className='text-md lg:text-base font-roboto'>Healthcare and Life Sciences</li>
+              <li className='text-md lg:text-base font-roboto'>Business and Management</li>
+              <li className='text-md lg:text-base font-roboto'>Engineering and Manufacturing</li>
+              <li className='text-md lg:text-base font-roboto'>Pharmaceutical and Biotechnology</li>
+              <li className='text-md lg:text-base font-roboto'>Finance and Accounting</li>
               <li className='text-md lg:text-base font-roboto'>Logistics and Supply Chain Management</li>
-              <li className='text-md lg:text-base font-roboto'>Research and Product Development</li>
+              <li className='text-md lg:text-base font-roboto'>Healthcare and Life Sciences</li>
+              <li className='text-md lg:text-base font-roboto'>Hospitality and Tourism</li>
+              <li className='text-md lg:text-base font-roboto'>Research and Development</li>
             </ul>
-            <p className='text-md lg:text-base font-roboto mt-3'>English-speaking opportunities exist, particularly in some international companies and
-              technology-related roles. However, learning Finnish or Swedish can significantly improve
-              employment prospects.</p>
-            <p className='text-md lg:text-base font-roboto mt-3'>Students seeking guidance from a study in Finland consultancy should consider programme
-              relevance, language requirements, and realistic employment opportunities before choosing a
-              university.</p>
         </div>
         <div className='mt-10'>
-           <h2 className='text-xl lg:text-2xl font-roboto font-semibold text-gray-500'>Why Finland's Economy Matters for Indian Students</h2>
+           <h2 className='text-xl lg:text-2xl font-roboto font-semibold text-gray-500'>Why Belgium's Economy Benefits International Students?</h2>
            <ul className='mt-5 space-y-4'>
              <li className=''>
-              <h4 className='text-lg lg:text-xl font-semibold font-roboto text-gray-500'>Innovation-Focused Education</h4>
-              <p className='text-md lg:text-base font-roboto mt-2'>Finland's universities and universities of applied sciences encourage problem-solving, research, practical projects, and collaboration with industry.</p>
-              <p className='text-md lg:text-base font-roboto mt-2'>This approach helps students develop knowledge and transferable skills for professional environments.</p>
+              <h4 className='text-lg lg:text-xl font-semibold font-roboto text-gray-500'>Strong European Business Connections</h4>
+              <p className='text-md lg:text-base font-roboto mt-2'>Belgium's position within the European Union provides access to a large and interconnected
+                economic region. Students can gain exposure to international business practices, European
+                markets, and multicultural professional environments.</p>
              </li>
              <li className=''>
-              <h4 className='text-lg lg:text-xl font-semibold font-roboto text-gray-500'>Opportunities in Emerging Industries</h4>
-              <p className='text-md lg:text-base font-roboto mt-2'>Finland's investment in digitalisation, clean technology, and research creates opportunities for students to explore emerging fields and specialised academic programmes.</p>
+              <h4 className='text-lg lg:text-xl font-semibold font-roboto text-gray-500'>Demand for Specialised Skills</h4>
+              <p className='text-md lg:text-base font-roboto mt-2'>Industries such as technology, engineering, pharmaceuticals, logistics, and financial services
+                require professionals with relevant qualifications and specialised skills. Students can prepare for
+                these sectors by selecting suitable academic programmes.</p>
              </li>
              <li className=''>
-              <h4 className='text-lg lg:text-xl font-semibold font-roboto text-gray-500'>International Business Exposure</h4>
-              <p className='text-md lg:text-base font-roboto mt-2'>As an EU member, Finland participates in international trade, research partnerships, and European business networks. Students can gain exposure to international working practices and multicultural environments.</p>
+              <h4 className='text-lg lg:text-xl font-semibold font-roboto text-gray-500'>Innovation and Research Opportunities</h4>
+              <p className='text-md lg:text-base font-roboto mt-2'>Belgium has an established research environment, particularly in pharmaceuticals,
+                biotechnology, engineering, and scientific development. Universities and research institutions
+                provide opportunities for students interested in innovation and advanced studies.</p>
              </li>
              <li className=''>
-              <h4 className='text-lg lg:text-xl font-semibold font-roboto text-gray-500'>Entrepreneurship and Startup Development</h4>
+              <h4 className='text-lg lg:text-xl font-semibold font-roboto text-gray-500'>International Business Environment</h4>
               <p className='text-md lg:text-base font-roboto mt-2'>
-                Finland supports entrepreneurship through innovation networks, startup communities, research institutions, and business development initiatives.
+                Belgium hosts multinational companies, international organisations, and business institutions.
+                This creates an environment where students can develop professional networks and understand
+                international business operations.
               </p>
+             </li>
+             <li className=''>
+              <h4 className='text-lg lg:text-xl font-semibold font-roboto text-gray-500'>Career Development Potential</h4>
               <p className='text-md lg:text-base font-roboto mt-2'>
-                Cities such as Helsinki, Espoo, Tampere, and Oulu have established innovation ecosystems
-                where students may explore entrepreneurship-related activities.
+                Studying in Belgium allows international students to develop academic knowledge, practical
+                skills, and cross-cultural experience. These qualities can support future career opportunities in
+                Belgium, India, and other international markets, depending on individual qualifications and
+                employment requirements.
               </p>
              </li>
            </ul>
         </div>
         <div className='mt-10'>
-           <h2 className='text-xl lg:text-2xl font-roboto font-semibold text-gray-500'>Finland's Future Economic Outlook</h2>
-           <p className='text-md lg:text-base font-roboto mt-2'>Finland's long-term economic priorities include digital transformation, sustainable energy, advanced manufacturing, research, and improved productivity.</p>
-           <p className='text-md lg:text-base font-roboto mt-2'>While the country has faced challenges involving economic growth, employment, and demographic changes, continued investment in education, technology, and innovation remains central to its development.</p>
-           <p className='text-md lg:text-base font-roboto mt-2'>For students planning to study in Finland in 2027, understanding these economic trends can help them make informed decisions about their courses and future career pathways.</p>
-           <p className='text-md lg:text-base font-roboto mt-2'>Choosing an academic programme aligned with personal interests, professional skills, and labour market requirements is more valuable than relying on general employment expectations.</p>
-        </div>
-        <div className='mt-10'>
-           <h2 className='text-xl lg:text-2xl font-roboto font-semibold text-gray-500'>Explore Your Study and Career Opportunities in Finland</h2>
-           <p className='text-md lg:text-base font-roboto mt-2'>Finland combines internationally recognised education, modern research facilities, technological development, and a strong commitment to sustainability.</p>
-           <p className='text-md lg:text-base font-roboto mt-2'>Whether you are interested in engineering, information technology, business, healthcare, or environmental sciences, understanding Finland's economy can help you identify suitable academic directions.</p>
-           <p className='text-md lg:text-base font-roboto mt-2'>Students researching Finland study visa consultants or professional admission guidance should evaluate university requirements, tuition fees, scholarship eligibility, living expenses, and residence permit conditions before applying.</p>
-           <p className='text-md lg:text-base font-roboto mt-2'>Planning to study in Finland? Explore universities, compare English-taught programmes, understand admission requirements, and take an informed step towards your international education journey.</p>
+           <h2 className='text-xl lg:text-2xl font-roboto font-semibold text-gray-500'>Belgiums Future Economic Outlook</h2>
+           <p className='text-md lg:text-base font-roboto mt-2'>Belgium is focusing on industrial growth, digital transformation, research, and sustainable innovation. Its pharmaceutical, chemical, manufacturing, logistics, and service sectors continue to support the economy.</p>
+           <p className='text-md lg:text-base font-roboto mt-2'>Despite challenges such as public debt and moderate growth, Belgium remains an important European business hub with strong infrastructure and global connections.</p>
+           <p className='text-md lg:text-base font-roboto mt-2'>For international students, these industries offer useful insights into future career opportunities. With guidance from experienced Belgium Study Abroad Consultants, students can choose career-focused programmes, explore universities, and plan their education journey.</p>
+           <p className='text-md lg:text-base font-roboto mt-2'>Study in Belgium with expert support for admissions, student visas, scholarships, and future opportunities.</p>
         </div>
         <div className="flex justify-end items-end">
             <Link href="/finland/culture" className="text-blue-500 font-roboto hover:underline">Read about culture <FaArrowRightLong className="inline-block"/></Link>

@@ -113,7 +113,7 @@ const page = () => {
 
   return (
     <>
-      <Breadcrumb heading={"More Than Education, It&#39;s the Belgium Experience"} />
+      <Breadcrumb heading={"More Than Education, It's the Belgium Experience"} />
       <div className='px-5 py-5'>
         <h2 className='text-2xl md:text-4xl font-aino'>Belgium</h2>
         <div className='grid grid-cols-1 md:grid-cols-2 gap-3'>
@@ -133,7 +133,7 @@ const page = () => {
             development, Belgium is an attractive choice for Indian students looking to build an international
             future.
         </p>
-        <Image className="rounded-md mt-5" width={540} height={360} src="/images/finland/state/finland-state.webp" alt="finland state of study"/>
+        <Image className="rounded-md mt-5" width={360} height={120} src="/images/belgium/state/belgium-state.webp" alt="finland state of study"/>
         </div>
         <div className='mt-6'>
             <h2 className='text-xl md:text-2xl font-roboto text-[#5d5b5b]'>Quick Facts About Belgium</h2>
