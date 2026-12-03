@@ -22,7 +22,7 @@ export const metadata = {
       "Finland student admission"
   ],
   alternates: {
-    canonical: "https://www.studyinfinland.in/study/bachelors"
+    canonical: "https://www.studyinbelgium.in/study/bachelors"
   },
   robots: {
     index: true,
@@ -30,7 +30,7 @@ export const metadata = {
   },
    openGraph: {
     type: "website",
-    url: "https://www.studyinfinland.in/study/bachelors/",
+    url: "https://www.studyinbelgium.in/study/bachelors/",
     siteName: "Study in Finland",
     title:
       "Bachelor Degree in Finland for Indian Students | Study in Finland",
@@ -38,7 +38,7 @@ export const metadata = {
       "Explore bachelor degree in Finland for Indian students. Discover top courses, universities, eligibility requirements, admission process and study opportunities.",
     images: [
       {
-        url: "https://www.studyinfinland.in/images/study/finland-01.webp",
+        url: "https://www.studyinbelgium.in/images/study/finland-01.webp",
         width: 1200,
         height: 630,
         alt: "Bachelor's Programs in Finland",
@@ -53,7 +53,7 @@ export const metadata = {
     description:
       "Explore bachelor degree in Finland for Indian students. Discover top courses, universities, eligibility requirements, admission process and study opportunities.",
     images: [
-      "https://www.studyinfinland.in/images/study/finland-01.webp",
+      "https://www.studyinbelgium.in/images/study/finland-01.webp",
     ],
   },
 }
@@ -66,25 +66,25 @@ const page = () => {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://www.studyinfinland.in/#organization",
+      "@id": "https://www.studyinbelgium.in/#organization",
       name: "Study in Finland",
-      url: "https://www.studyinfinland.in",
+      url: "https://www.studyinbelgium.in",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.studyinfinland.in/images/logos/logo.webp",
+        url: "https://www.studyinbelgium.in/images/logos/logo.webp",
       },
     },
     {
       "@type": "WebPage",
       "@id":
-        "https://www.studyinfinland.in/study/bachelors/#webpage",
+        "https://www.studyinbelgium.in/study/bachelors/#webpage",
       url:
-        "https://www.studyinfinland.in/study/bachelors/",
+        "https://www.studyinbelgium.in/study/bachelors/",
       name: "Bachelor Degree in Finland for Indian Students | Study in Finland",
       description:
         "Explore bachelor degree in Finland for Indian students. Discover top courses, universities, eligibility requirements, admission process and study opportunities.",
       isPartOf: {
-        "@id": "https://www.studyinfinland.in/#website",
+        "@id": "https://www.studyinbelgium.in/#website",
       },
       inLanguage: "en",
     },
@@ -95,20 +95,20 @@ const page = () => {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://www.studyinlithuania.in/",
+          item: "https://www.studyinbelgium.in/",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Study",
-          item: "https://www.studyinlithuania.in/study/",
+          item: "https://www.studyinbelgium.in/study/",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Bachelor's",
           item:
-            "https://www.studyinlithuania.in/study/bachelors/",
+            "https://www.studyinbelgium.in/study/bachelors/",
         },
       ],
     },
@@ -117,92 +117,66 @@ const page = () => {
 
   return (
     <>
-      <Breadcrumb heading={"Begin Your International Education Journey with a Bachelor's Degree in Finland"}/>
+      <Breadcrumb heading={"Start Your Bachelor's Journey in Belgium: European Education, Global Opportunities"}/>
       <div className='py-12 px-10'>
-        <h2 className='text-2xl md:text-4xl font-aino'>Bachelor’s Courses in Lithuania</h2>
-        <p className='mt-3 text-md lg:text-base text-justify text-roboto'>Finnish universities and Universities of Applied Sciences (UAS) offer a wide range of undergraduate programmes across different academic fields. Students can choose courses based on their interests, academic background and career goals.</p>
+        <h2 className='text-2xl md:text-4xl font-aino'>Bachelor's Degree in Belgium</h2>
+        <p className="mt-3 text-md lg:text-base text-justify text-roboto">Belgium is an attractive destination for students looking to pursue undergraduate education in Europe. Its universities and universities of applied sciences offer academic programmes across different fields, along with opportunities for research, practical learning, and international exposure.</p>
+        <p className="mt-3 text-md lg:text-base text-justify text-roboto">Students planning to study in Belgium can explore subjects such as Business, Engineering,
+          Information Technology, Economics, Social Sciences, and Healthcare. While many English-
+          taught options are available, particularly in certain institutions, students should remember that
+          several Bachelor's programmes are taught in Dutch or French.</p>
+        <p className='mt-3 text-md lg:text-base text-justify text-roboto'>With the right course and university, a Bachelor's degree in Belgium can help students build a strong academic foundation and prepare for future career opportunities.</p>
+        <h2 className='text-2xl md:text-4xl font-aino mt-5'>Bachelor's Courses in Belgium</h2>
+        <p className='mt-3 text-md lg:text-base text-justify text-roboto'>Bachelor's degree programmes in Belgium generally take 3 years to complete, although some professional or specialised programmes may have a duration of 4 years. Universities combine academic learning with practical projects, research activities, and industry-related knowledge.</p>
+        <p className='mt-3 text-md lg:text-base text-justify text-roboto'>The language of instruction depends on the university and programme. Students can find selected English-taught Bachelor's courses, while Dutch and French are also widely used in higher education.</p>
         <div className='mt-10'>
-          <h2 className='text-xl md:text-2xl font-roboto text-gray-500'>Popular Courses</h2>
+          <h2 className='text-xl md:text-2xl font-roboto text-gray-500'>Popular Bachelor's Courses in Belgium</h2>
+          <p className='mt-3 text-md lg:text-base text-justify text-roboto'>Students can explore undergraduate programmes in several academic fields, including:</p>
           <ul className='mt-5 space-y-2'>
             <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Business Administration</li>
             <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;International Business</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Computer Science and Information Technology</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Software Engineering</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Mechanical Engineering</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Electrical Engineering</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Nursing and Healthcare</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Tourism and Hospitality Management</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Design and Creative Industries</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Environmental Sciences</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Business Management</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Computer Science</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Information Technology</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Engineering</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Artificial Intelligence</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Economics and Finance</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Biomedical Sciences</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Social Sciences</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Communication and Media Studies</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Hospitality and Tourism Management</li>
           </ul>
-        <p className='mt-3 text-md lg:text-base text-justify text-roboto'>Bachelor's degrees generally take 3 years at research universities and 3.5–4 years at Universities of Applied Sciences, depending on the programme.</p>
         </div>
         <div className='mt-10'>
-          <h2 className='text-xl md:text-2xl font-roboto text-gray-500'>Eligibility Requirements to Study Bachelor's in Finland</h2>
-          <p className='mt-3 text-md lg:text-base text-justify text-roboto'>Indian students must meet the admission criteria of their selected university and programme.</p>
-          <p className='mt-3 text-md lg:text-base text-justify text-roboto'>General eligibility requirements include:</p>
+          <h2 className='text-xl md:text-2xl font-roboto text-gray-500'>Eligibility Requirements</h2>
+          <p className='mt-3 text-md lg:text-base text-justify text-roboto'>Students planning to apply for a Bachelor's degree in Belgium generally need to meet the following requirements:</p>
           <ul className='mt-5 space-y-2'>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Completion of Class 12 from a recognised education board</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Academic transcripts and educational certificates</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Valid passport</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;English language proficiency through IELTS, TOEFL, PTE or other accepted qualifications, where required.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;SAT scores or entrance examinations, if required by the university</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Additional documents or portfolios for specific programmes</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Successful completion of Class 12 or equivalent secondary education.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Academic transcripts and school-leaving certificates.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;A secondary school qualification that provides access to higher education in the country where it was awarded.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Proof of English, Dutch, or French language proficiency, depending on the programme.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;A valid passport.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Additional documents required by the selected university.</li>
           </ul>
-          <p className='mt-3 text-md lg:text-base text-justify text-roboto'>Admission requirements and English language scores vary between institutions, so students
-should check the individual programme criteria.</p>
+          <p className='mt-3 text-md lg:text-base text-justify text-roboto'>Important: Students with Indian Class 12 qualifications may need to complete an individual diploma assessment or equivalence procedure, depending on the university and language community. Some programmes may also have entrance examinations or additional academic requirements.</p>
         </div>
         <div className='mt-10'>
-          <h2 className="text-xl md:text-2xl font-roboto text-gray-500">Why Study Bachelor's in Finland?</h2>
-          <p className='mt-3 text-md lg:text-base text-justify text-roboto'>Finland offers several advantages for international students looking for quality undergraduate education.</p>
+          <h2 className="text-xl md:text-2xl font-roboto text-gray-500">Why Choose a Bachelor's Degree in Belgium?</h2>
           <ul className='mt-5 space-y-2'>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">Globally Recognised Education:</span> Earn an internationally respected European qualification.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">English-Taught Programmes:</span> Choose from undergraduate courses available in English.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">Practical Learning:</span> Develop industry-relevant skills through projects and practical training.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">Modern Universities:</span> Access advanced learning facilities and innovative teaching methods.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">Scholarship Opportunities:</span> Explore university-specific scholarships and tuition fee waivers.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">International Exposure:</span> Study in a multicultural environment and build global connections.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">Quality of Life:</span> Experience Finland's safe surroundings, modern infrastructure and natural beauty.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">European Education:</span> Study at established universities and higher education institutions with international academic recognition.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">International Learning Environment:</span> Experience a multicultural campus and interact with students from different backgrounds.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">English-Taught Options:</span> Explore selected undergraduate programmes available in English.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">Diverse Course Choices:</span> Choose from Business, Engineering, IT, Economics, Healthcare, and other academic fields.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">Practical Learning:</span> Develop subject knowledge through projects, research, and practical training opportunities.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">European Exposure:</span> Experience life in a country connected to major European business and academic networks.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<span className="font-semibold">Career Development:</span> Build skills and knowledge that can support future career plans.</li>
           </ul>
-        </div>
-        <div className='mt-10'>
-           <h2 className="text-xl md:text-2xl font-roboto text-gray-500">Tuition Fees and Scholarships in Finland</h2>
-           <p className='mt-3 text-md lg:text-base text-justify text-roboto'>Tuition fees for non-EU/EEA students enrolled in English-taught Bachelor's programmes generally range from €9,000 to €20,000 per year, depending on the university and course.</p>
-           <p className='mt-3 text-md lg:text-base text-justify text-roboto'>Many Finnish universities offer scholarships and tuition fee waivers to eligible international students. Students should also budget for accommodation, food, transportation and other living expenses.</p>
-        </div>
-        <div className='mt-10'>
-           <h2 className="text-xl md:text-2xl font-roboto text-gray-500">How to Apply for a Bachelor's Degree in Finland?</h2>
-           <p className='mt-3 text-md lg:text-base text-justify text-roboto'>The general admission process involves the following steps:</p>
-           <ul className='mt-5 space-y-2'>
-            <li className="text-md lg:text-base font-roboto">1.	Select a suitable Bachelor's course and university.</li>
-            <li className="text-md lg:text-base font-roboto">2.	Check academic eligibility and English language requirements.</li>
-            <li className="text-md lg:text-base font-roboto">3.	Prepare educational certificates, transcripts and other documents.</li>
-            <li className="text-md lg:text-base font-roboto">4.	Submit your application through Studyinfo.fi or the university's application portal, as applicable.</li>
-            <li className="text-md lg:text-base font-roboto">5.	Complete entrance examinations or interviews, if required.</li>
-            <li className="text-md lg:text-base font-roboto">6.	Receive and accept your admission offer.</li>
-            <li className="text-md lg:text-base font-roboto">7.	Apply for a Finnish student residence permit.</li>
-           </ul>
-           <p className="mt-3 text-md lg:text-base text-justify text-roboto">Students should check university-specific deadlines and prepare their applications in advance.</p>
-        </div>
-        <div className='mt-10'>
-          <h2 className="text-xl md:text-2xl font-roboto text-gray-500">Study in Finland Consultants – Get Expert Guidance from Indo European</h2>
-          <p className="mt-3 text-md lg:text-base text-justify text-roboto">Planning to study abroad involves several important decisions, from selecting the right university to completing admission formalities. Professional guidance can help make your application journey more organised.</p>
-          <p className="mt-3 text-md lg:text-base text-justify text-roboto">At <Link href={'https://www.indoeuropean.in'} className="font-semibold font-roboto hover:underline">Indo European</Link>, we assist students planning to study in Finland with:</p>
-          <ul className='mt-5 space-y-2'>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;University and course selection</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Academic profile assessment</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Admission eligibility guidance</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;IELTS, PTE and other English test preparation</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Application and documentation assistance</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Student residence permit guidance</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Pre-departure assistance</li>
-          </ul>
-          <p className="mt-3 text-md lg:text-base text-justify text-roboto">If you are searching for reliable Study in Finland consultants or a trusted Finland education consultancy, our team can help you explore suitable study options based on your academic goals.</p>
-        </div>
-        <div className='mt-10'>
-          <h2 className="text-xl md:text-2xl font-roboto text-gray-500">Start Your Bachelor's Journey in Finland Today!</h2>
-          <p className="my-2 text-md lg:text-base text-justify text-roboto">Take the first step towards an international degree and a brighter future. Explore Finnish universities, discover suitable Bachelor's programmes and get expert guidance throughout your study abroad journey.</p>
-          <p className="my-2 text-md lg:text-base text-justify text-roboto font-semibold">Book Your Free Study in Finland Consultation with Indo European Today!</p>
+          <p className='mt-3 text-md lg:text-base text-justify text-roboto'>If you are planning to study in Belgium after Class 12, experienced Belgium Study Abroad
+            Consultants can help you explore suitable universities, understand eligibility requirements, and
+            prepare your application. With the right Belgium Study Abroad Consultancy and professional
+            Study Abroad Consultancy support, you can plan your undergraduate education with greater
+            clarity.</p>
+            <p className='mt-3 text-md lg:text-base text-justify text-roboto'>Helping students move closer to their dream of studying in Belgium with expert guidance on university admissions, student visas, scholarships, and career opportunities.</p>
         </div>
         <div className="flex justify-end items-end mt-5">
             <Link href="/study/masters" className="text-blue-500 font-roboto hover:underline">Read about masters programme <FaArrowRightLong className="inline-block"/></Link>

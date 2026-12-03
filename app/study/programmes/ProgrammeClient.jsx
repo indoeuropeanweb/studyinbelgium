@@ -36,7 +36,7 @@ const ProgrammeClient = () => {
     const fetchCourses = async () => {
       try {
         setLoading(true);
-        const url = `https://crm.indoeuropean.in/WebService/CourseFinder/Programs_api.asmx/ProgramsAPI?countryid=62&univid=${filters.university || ""}&levelid=${filters.level || ""}&intakeid=&searchtext=${filters.searchText || ""}`;
+        const url = `https://crm.indoeuropean.in/WebService/CourseFinder/Programs_api.asmx/ProgramsAPI?countryid=18&univid=${filters.university || ""}&levelid=${filters.level || ""}&intakeid=&searchtext=${filters.searchText || ""}`;
         const response = await axios.get(url);
 
         setCourseData(response?.data);

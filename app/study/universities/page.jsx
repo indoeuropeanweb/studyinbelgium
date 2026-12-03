@@ -48,177 +48,167 @@ export const metadata = {
 
 const page = () => {
 
-  const univeristiesData = [
+
+const univeristiesData = [
   {
-    "id": 1,
-    "name": "University of Helsinki",
-    "img_url": "/images/universities/university-of-helsinki.webp",
-    "rankingRecognition": "One of Finland's leading research universities, recognised internationally for its academic excellence, scientific research, and contributions to education and innovation.",
-    "academicStrength": [
+    id: 1,
+    name: "KU Leuven",
+    img_url: "/images/universities/ku-leuven.webp",
+    rankingRecognition:
+      "KU Leuven is one of Belgium's oldest and most recognised research universities. Established in 1425, it is known for its academic excellence, international outlook, and strong research environment.",
+    academicStrength: [
+      "Engineering",
+      "Computer Science",
+      "Business",
       "Medicine",
+      "Biomedical Sciences",
       "Law",
-      "Business",
-      "Life Sciences",
       "Social Sciences"
     ]
   },
   {
-    "id": 2,
-    "name": "Aalto University",
-    "img_url": "/images/universities/aalto-university.webp",
-    "rankingRecognition": "A globally recognised university known for combining technology, business, science, and arts. It has a strong reputation for innovation, entrepreneurship, and interdisciplinary education.",
-    "academicStrength": [
-      "Business",
-      "Engineering",
-      "Computer Science",
-      "Data Science",
-      "Design"
-    ]
-  },
-  {
-    "id": 3,
-    "name": "Tampere University",
-    "img_url": "/images/universities/tampere-university.webp",
-    "rankingRecognition": "A well-established multidisciplinary research university known for its innovative teaching methods, technological research, and international academic collaborations.",
-    "academicStrength": [
-      "Engineering",
-      "Information Technology",
-      "Health Sciences",
-      "Business",
-      "Social Sciences"
-    ]
-  },
-  {
-    "id": 4,
-    "name": "University of Turku",
-    "img_url": "/images/universities/university-of-turku.webp",
-    "rankingRecognition": "An internationally recognised research university offering diverse academic programmes and strong research opportunities across multiple disciplines.",
-    "academicStrength": [
-      "Medicine",
-      "Business",
-      "Computer Science",
+    id: 2,
+    name: "Ghent University",
+    img_url: "/images/universities/ghent-university.webp",
+    rankingRecognition:
+      "Ghent University is a leading public research university with a strong international presence. It is recognised for its research activities, innovative teaching methods, and collaborations across different academic fields.",
+    academicStrength: [
       "Biotechnology",
-      "Education"
-    ]
-  },
-  {
-    "id": 5,
-    "name": "University of Oulu",
-    "img_url": "/images/universities/university-of-oulu.webp",
-    "rankingRecognition": "Recognised for its research and innovation in technology, engineering, and science, with strong international academic and industry connections.",
-    "academicStrength": [
-      "Computer Science",
       "Engineering",
-      "Wireless Communications",
-      "Business",
-      "Natural Sciences"
-    ]
-  },
-  {
-    "id": 6,
-    "name": "LUT University",
-    "img_url": "/images/universities/lut-university.webp",
-    "rankingRecognition": "A leading Finnish public science university recognised for its focus on sustainable technology, business, innovation, and environmental solutions.",
-    "academicStrength": [
-      "Mechanical Engineering",
-      "Software Engineering",
-      "Business",
-      "Energy Technology",
-      "Sustainability"
-    ]
-  },
-  {
-    "id": 7,
-    "name": "University of Eastern Finland",
-    "img_url": "/images/universities/university-of-eastern-finland.webp",
-    "rankingRecognition": "One of Finland&#39;s multidisciplinary universities, recognised for research and education in health sciences, environmental studies, business, and technology.",
-    "academicStrength": [
-      "Medicine",
-      "Public Health",
       "Environmental Sciences",
-      "Business",
-      "Information Technology"
-    ]
-  },
-  {
-    "id": 8,
-    "name": "University of Jyväskylä",
-    "img_url": "/images/universities/university-of-jyvaskayla.webp",
-    "rankingRecognition": "An established Finnish university known for its strong academic reputation, research activities, and international programmes in education, science, and business.",
-    "academicStrength": [
-      "Education",
+      "Life Sciences",
+      "Economics",
       "Psychology",
-      "Business",
-      "Sports Sciences",
-      "Information Technology"
+      "Computer Science"
     ]
   },
   {
-    "id": 9,
-    "name": "University of Vaasa",
-    "img_url": "/images/universities/university-of-vaasa.webp",
-    "rankingRecognition": "Recognised for its international approach to higher education, with particular strengths in business, economics, management, and energy technology.",
-    "academicStrength": [
+    id: 3,
+    name: "University of Antwerp",
+    img_url: "/images/universities/university-of-antwerp.webp",
+    rankingRecognition:
+      "Located in one of Belgium's major business and port cities, the University of Antwerp is known for its research-focused education and international academic environment.",
+    academicStrength: [
       "Business Administration",
-      "Finance",
       "Economics",
-      "Management",
-      "Energy Technology"
-    ]
-  },
-  {
-    "id": 10,
-    "name": "University of Lapland",
-    "img_url": "/images/universities/university-of-lapland.webp",
-    "rankingRecognition": "A recognised university in Northern Finland, known for its specialised academic programmes in tourism, arts, law, education, and social sciences.",
-    "academicStrength": [
-      "Tourism",
-      "Business",
-      "Law",
-      "Education",
-      "Art and Design"
-    ]
-  },
-  {
-    "id": 11,
-    "name": "Hanken School of Economics",
-    "img_url": "/images/universities/hanken-school-of-economics.webp",
-    "rankingRecognition": "One of Finland&#39;s established business schools, known for international business education, research, and strong connections with the corporate sector.",
-    "academicStrength": [
-      "Finance",
-      "Marketing",
-      "Economics",
-      "Management",
-      "Accounting"
-    ]
-  },
-  {
-    "id": 12,
-    "name": "Åbo Akademi University",
-    "img_url": "/images/universities/abo-akademi-university.webp",
-    "rankingRecognition": "A well-known multidisciplinary university in Finland, recognised for its research, international academic environment, and education across various disciplines.",
-    "academicStrength": [
-      "Business",
-      "Chemical Engineering",
-      "Natural Sciences",
+      "Biomedical Sciences",
+      "Pharmaceutical Sciences",
       "Social Sciences",
-      "Information Technology"
+      "Law"
     ]
   },
   {
-    "id": 13,
-    "name": "University of the Arts Helsinki",
-    "img_url": "/images/universities/university-of-the-arts-helsinki.webp",
-    "rankingRecognition": "Finland's leading specialised university for arts education, bringing together renowned academies focused on creative learning, artistic research, and professional development.",
-    "academicStrength": [
-      "Fine Arts",
-      "Music",
-      "Theatre",
-      "Dance",
-      "Performing Arts"
+    id: 4,
+    name: "Vrije Universiteit Brussel (VUB)",
+    img_url: "/images/universities/vrije-universiteit-brussel.webp",
+    rankingRecognition:
+      "Vrije Universiteit Brussel is an internationally oriented university located in Brussels. It offers a multicultural learning environment with a strong focus on research, innovation, and global collaboration.",
+    academicStrength: [
+      "Business Economics",
+      "Engineering",
+      "Computer Science",
+      "International Relations",
+      "Social Sciences",
+      "Life Sciences"
+    ]
+  },
+  {
+    id: 5,
+    name: "Hasselt University",
+    img_url: "/images/universities/hasselt-university.webp",
+    rankingRecognition:
+      "Hasselt University is known for its innovative teaching approach, research activities, and close connections with industry. It provides an international learning environment across several specialised fields.",
+    academicStrength: [
+      "Business Economics",
+      "Transportation Sciences",
+      "Biomedical Sciences",
+      "Statistics",
+      "Environmental Sciences",
+      "Technology"
+    ]
+  },
+  {
+    id: 6,
+    name: "UCLouvain",
+    img_url: "/images/universities/UCLouvain.webp",
+    rankingRecognition:
+      "UCLouvain is one of Belgium's leading French-speaking universities, recognised for its academic research, international partnerships, and diverse study opportunities.",
+    academicStrength: [
+      "Business and Economics",
+      "Engineering",
+      "Computer Science",
+      "Law",
+      "Political Science",
+      "Medicine",
+      "Social Sciences"
+    ]
+  },
+  {
+    id: 7,
+    name: "University of Liège (ULiège)",
+    img_url: "/images/universities/university-of-liège.webp",
+    rankingRecognition:
+      "The University of Liège is a well-established public research university offering programmes across various academic disciplines. It is recognised for its scientific research and international academic collaborations.",
+    academicStrength: [
+      "Engineering",
+      "Computer Science",
+      "Veterinary Sciences",
+      "Medicine",
+      "Management",
+      "Environmental Sciences",
+      "Economics"
+    ]
+  },
+  {
+    id: 8,
+    name: "Université libre de Bruxelles (ULB)",
+    img_url: "/images/universities/université-libre-de-bruxelles.webp",
+    rankingRecognition:
+      "Located in Brussels, ULB is an internationally recognised research university known for its academic independence, multicultural environment, and strong research culture.",
+    academicStrength: [
+      "Political Science",
+      "International Relations",
+      "Economics",
+      "Business",
+      "Engineering",
+      "Medicine",
+      "Social Sciences"
+    ]
+  },
+  {
+    id: 9,
+    name: "University of Namur (UNamur)",
+    img_url: "/images/universities/university-of-namur.webp",
+    rankingRecognition:
+      "The University of Namur is known for its student-focused academic environment, research activities, and interdisciplinary approach to higher education.",
+    academicStrength: [
+      "Computer Science",
+      "Economics",
+      "Management",
+      "Law",
+      "Biology",
+      "Chemistry",
+      "Social Sciences"
+    ]
+  },
+  {
+    id: 10,
+    name: "University of Mons (UMONS)",
+    img_url: "/images/universities/university-of-mons.webp",
+    rankingRecognition:
+      "The University of Mons offers research-oriented education and practical learning opportunities across science, technology, and humanities-related disciplines.",
+    academicStrength: [
+      "Engineering",
+      "Computer Science",
+      "Materials Science",
+      "Chemistry",
+      "Business Management",
+      "Psychology",
+      "Social Sciences"
     ]
   }
-]
+];
+
 
 const schema = {
       "@context": "https://schema.org",
@@ -281,18 +271,20 @@ const schema = {
 
   return (
     <>
-      <Breadcrumb heading={'Top Universities in Finland: Explore Leading Institutions for Indian Students'}/>
+      <Breadcrumb heading={'Top Universities in Belgium: Explore Leading Institutions for Indian Students'}/>
       <div className="px-10 mt-10">
-         <h2 className="font-aino text-2xl md:text-4xl">Explore Top Universities in Finland</h2>
-         <p className="mt-5">Finland is home to internationally recognised universities offering quality education, modern
-            learning facilities, and globally valued degrees. Students can explore academic opportunities in
-            business, engineering, medicine, information technology, management, and social sciences.<br />
-            Finnish universities focus on research, innovation, and practical learning, providing Bachelor's,
-            Master's, and PhD programmes. Many institutions also offer English-taught programmes,
-            making Finland an attractive destination for Indian and international students.
+         <h2 className="font-aino text-2xl md:text-4xl">10 Belgian Universities That Deserve Your Attention</h2>
+         <p className="mt-5">Belgium is home to several well-recognised universities offering quality education, research
+            opportunities, and internationally focused study programmes. Students can explore a wide
+            range of academic fields, including Business, Engineering, Information Technology, Medicine,
+            Life Sciences, Economics, and Social Sciences.<br />
+            Many Belgian universities offer English-taught programmes, particularly at the Master's level,
+            making them an attractive option for international students. Whether you are planning to pursue
+            a Bachelor's, Master's, or PhD, you can find institutions that match your academic interests and
+            career goals.
           </p>
           <div className="mt-12">
-          <h2 className="font-aino text-2xl md:text-4xl">Discover Leading Universities in Finland</h2>
+          <h2 className="font-aino text-2xl md:text-4xl">Discover Leading Universities in Belgium</h2>
           <div className="mt-5">
                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {univeristiesData.map((university) => (
@@ -360,9 +352,20 @@ const schema = {
                   </div>
           </div>
           <div className="mt-10">
-            <h5 className="text-lg font-bold text-gray-600">Explore Your Study Opportunities in Finland</h5>
+            <h5 className="text-lg font-bold text-gray-600">Study at the Best Universities in Belgium</h5>
             <p className="text-gray-600 mt-2">
-              Study in Finland and explore globally recognised universities offering quality education and international career opportunities. Connect with the <Link className="font-semibold hover:underline" href="/contact">best Finland consultants</Link> for professional guidance on university selection, admission applications, and your study abroad journey.
+              Whether your interests lie in Business, Engineering, Medicine, Information Technology, or
+              Social Sciences, Belgian universities offer a variety of options to explore. The right choice
+              depends on your academic background, preferred course, language requirements, budget, and
+              future plans.
+              <br />
+              Planning to study in Belgium? A reliable Belgium Study Abroad Consultancy can help you
+              shortlist suitable universities, understand admission requirements, prepare applications, and
+              navigate the student visa process. With support from experienced Study Abroad Consultancy
+              professionals, you can make informed decisions and move closer to your European education
+              goals.
+              <br />
+              Helping students achieve their dream of studying in Belgium with expert guidance on university admissions, student visas, scholarships, and career opportunities.
             </p>
           </div>
           </div>

@@ -19,7 +19,7 @@ export const metadata = {
       "Finland education for Indians"
   ],
   alternates: {
-    canonical: "https://www.studyinfinland.in/student-ambassadors/"
+    canonical: "https://www.studyinbelgium.in/student-ambassadors/"
   },
   robots: {
     index: true,
@@ -32,12 +32,12 @@ export const metadata = {
     description:
       "Explore inspiring experiences of Indian students in Finland. Discover their university journeys, courses, admission experiences and student life with expert guidance.",
     url:
-      "https://www.studyinfinland.in/student-ambassadors/",
+      "https://www.studyinbelgium.in/student-ambassadors/",
     siteName: "Study in Finland Centre",
     images: [
       {
         url:
-          "https://www.studyinfinland.in/images/student-ambassadors/student-01.webp",
+          "https://www.studyinbelgium.in/images/student-ambassadors/student-01.webp",
         width: 1200,
         height: 630,
         alt: "Student Experiences in Finland",
@@ -51,7 +51,7 @@ export const metadata = {
     description:
       "Explore inspiring experiences of Indian students in Finland. Discover their university journeys, courses, admission experiences and student life with expert guidance.",
     images: [
-      "https://www.studyinfinland.in/images/student-ambassadors/student-01.webp",
+      "https://www.studyinbelgium.in/images/student-ambassadors/student-01.webp",
     ],
   },
 }
@@ -60,101 +60,29 @@ const page = () => {
 
   const students = [
   {
-    "name": "Lovepreet Singh",
-    "university": "SMK University of Applied Social Sciences",
-    "country": "Lithuania",
-    "course": "Bachelor of Science in Nursing",
+    "name": "Damanpreet Kaur",
+    "university": "Howard University Of Applied Sciences",
+    "country": "Belgium",
+    "course": "MSc. in International Business",
     "img_url": "/images/student-ambassadors/student-01.webp",
-    "testimonial": "Choosing the Study in Lithuania Centre was one of the best decisions for my study abroad journey. From admission guidance to Lithuania student visa support, the team assisted me at every step. Today, I am happily pursuing my Nursing degree in Lithuania."
+    "testimonial": "My experience of applying to Belgium has been really good. From choosing the right course to completing my university application and visa process, I received guidance at every step. Studying International Business at Howest University of Applied Sciences is an exciting opportunity for me. I'm grateful for all the support that helped me move closer to my study abroad dream."
   },
   {
-    "name": "Vansh Kapoor",
-    "university": "SMK University of Applied Social Sciences",
-    "country": "Lithuania",
-    "course": "Bachelor's in Business Building",
+    "name": "Happy Singh",
+    "university": "Howard University Of Applied Sciences",
+    "country": "Belgium",
+    "course": " Master in Information Management",
     "img_url": "/images/student-ambassadors/student-02.webp",
-    "testimonial": "I always wanted to study in Lithuania, and the guidance I received made the process simple and stress-free. The team helped me with university applications, documentation, and visa preparation. I am thankful for their continuous support."
+    "testimonial": "Getting the opportunity to study in Belgium feels like a big achievement for me. Initially, I had several questions about university admission, documentation and the visa process, but the proper guidance made everything much easier. I'm happy to begin my Master's in Information Management at Howest University of Applied Sciences and look forward to this new chapter of my life."
   },
   {
-    "name": "Jourdaine John D'Souza",
-    "university": "SMK University of Applied Social Sciences",
-    "country": "Lithuania",
-    "course": "Bachelor's in Business Management",
+    "name": "Cherish Saini",
+    "university": "Howard University Of Applied Sciences",
+    "country": "Belgium",
+    "course": "Master In International Business",
     "img_url": "/images/student-ambassadors/student-03.webp",
-    "testimonial": "My experience was excellent from start to finish. The counselling sessions helped me choose the right course and university. Thanks to their expertise in the Lithuania admission process, I successfully secured my place at a leading Lithuanian university."
+    "testimonial": "Studying abroad has always been something I wanted to experience, and Belgium has made that dream possible. The entire journey, from understanding admission requirements to preparing my visa documents, became much smoother with the right assistance. I'm excited to start my Master's in International Business at Howest University of Applied Sciences and explore new learning opportunities."
   },
-  {
-    "name": "Vijaya Gowthami Bowddu",
-    "university": "Kazimieras Simonavicius University",
-    "country": "Lithuania",
-    "course": "Master in Computer Science (Artificial Intelligence)",
-    "img_url": "/images/student-ambassadors/student-04.webp",
-    "testimonial": "Pursuing a Master's degree in Artificial Intelligence abroad was a dream come true. The Lithuania education consultant team guided me through admissions, documentation, and visa procedures. Their support helped me achieve my academic goals with confidence."
-  },
-  {
-    "name": "Gurpreet Singh",
-    "university": "Kazimieras Simonavicius University",
-    "country": "Lithuania",
-    "course": "Bachelor in Hospitality Management",
-    "img_url": "/images/student-ambassadors/student-05.webp",
-    "testimonial": "The entire process was smooth and well-organised. I received excellent assistance with university admission and Lithuania student visa requirements. The team was always available whenever I needed guidance, making my journey stress-free."
-  },
-  {
-    "name": "Manpreet Singh",
-    "university": "Kazimieras Simonavicius University",
-    "country": "Lithuania",
-    "course": "Bachelor's in Business Management",
-    "img_url": "/images/student-ambassadors/student-06.webp",
-    "testimonial": "I am grateful for the support I received throughout my study abroad application. From selecting the right programme to completing the Lithuania university admission process, everything was handled professionally and efficiently."
-  },
-  {
-    "name": "Mehak Jain",
-    "university": "Vilnius Technical University",
-    "country": "Lithuania",
-    "course": "Bachelor in Computer Engineering",
-    "img_url": "/images/student-ambassadors/student-07.webp",
-    "testimonial": "I was looking for trusted guidance to study abroad in Lithuania, and I received exactly that. The admission process was smooth, and the team provided complete support for visa preparation. Their professionalism made a huge difference."
-  },
-  {
-    "name": "Prem Kumar",
-    "university": "Vilnius Technical University",
-    "country": "Lithuania",
-    "course": "Bachelor in Mechatronics and Robotics",
-    "img_url": "/images/student-ambassadors/student-08.webp",
-    "testimonial": "My dream of studying engineering abroad became a reality thanks to the expert guidance I received. The Study in Lithuania Centre helped me understand every step of the admission and visa process, making everything simple and transparent."
-  },
-  {
-    "name": "Himanshi Vaid",
-    "university": "Vilnius Technical University",
-    "country": "Lithuania",
-    "course": "MSc Data Science",
-    "img_url": "/images/student-ambassadors/student-09.webp",
-    "testimonial": "The counselling and support I received were outstanding. The team guided me throughout the Lithuania higher education application process and ensured all my documents were prepared correctly. I am thankful for their dedication and assistance."
-  },
-  {
-    "name": "Parth Raja Sahu",
-    "university": "Vilnius Technical University",
-    "country": "Lithuania",
-    "course": "Master in Mechanical Engineering",
-    "img_url": "/images/student-ambassadors/student-10.webp",
-    "testimonial": "My experience with the Lithuania study abroad consultant team was exceptional. They provided clear guidance on university selection, applications, and visa procedures. Their support helped me start my Master's degree journey without any complications."
-  },
-  {
-    "name": "Pratishtha Golia",
-    "university": "Vilnius Technical University",
-    "country": "Lithuania",
-    "course": "Bachelor's in Computer Science",
-    "img_url": "/images/student-ambassadors/student-11.webp",
-    "testimonial": "The team made my admission journey smooth and hassle-free. From choosing the right programme to preparing for my Lithuania student visa application, I received complete support. I highly recommend their services to future students."
-  },
-  {
-    "name": "Hashmita H. Sargunam",
-    "university": "Vilnius Technical University",
-    "country": "Lithuania",
-    "course": "Bachelor's in Computer Science",
-    "img_url": "/images/student-ambassadors/student-12.webp",
-    "testimonial": "I am grateful for the professional guidance I received throughout my study abroad journey. The team helped me with university applications, documentation, and visa preparation. Thanks to their support, I was able to begin my studies in Lithuania confidently."
-  }
 ]
 
   const schemaData = {
@@ -162,20 +90,20 @@ const page = () => {
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://www.studyinfinland.in/",
+        "@id": "https://www.studyinbelgium.in/",
         "name": "Study in Finland Centre",
-        "url": "https://www.studyinfinland.in/",
+        "url": "https://www.studyinbelgium.in/",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.studyinfinland.in/images/logos/logo.png"
+          "url": "https://www.studyinbelgium.in/images/logos/logo.png"
         }
       },
       {
         "@type": "WebPage",
         "@id":
-          "https://www.studyinfinland.in/student-ambassadors/",
+          "https://www.studyinbelgium.in/student-ambassadors/",
         "url":
-          "https://www.studyinfinland.in/student-ambassadors/",
+          "https://www.studyinbelgium.in/student-ambassadors/",
         "name": "Indian Students in Finland: Student Success Stories & Experiences",
         "description":
           "Explore inspiring experiences of Indian students in Finland. Discover their university journeys, courses, admission experiences and student life with expert guidance."
@@ -183,19 +111,19 @@ const page = () => {
           {
       "@type": "BreadcrumbList",
       "@id":
-        "https://www.studyinfinland.in/student-ambassadors/#breadcrumb",
+        "https://www.studyinbelgium.in/student-ambassadors/#breadcrumb",
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://www.studyinfinland.in/",
+          item: "https://www.studyinbelgium.in/",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Student Ambassadors",
-          item: "https://www.studyinfinland.in/student-ambassadors/",
+          item: "https://www.studyinbelgium.in/student-ambassadors/",
         },
       ],
     },
@@ -204,7 +132,7 @@ const page = () => {
 
   return (
     <>
-     <Breadcrumb heading="Our Students' Experiences: Life and Study in Finland"/>
+     <Breadcrumb heading="Our Students' Experiences: Life and Study in Belgium"/>
      <section className='max-w-6xl mx-auto'>
        <div className='py-10 px-5'>
         <div className="grid grid-cols-1 gap-5 lg:gap-8">

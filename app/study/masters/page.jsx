@@ -131,103 +131,82 @@ const page = () => {
 
   return (
     <>
-      <Breadcrumb heading={"Study Master's Degrees in Finland"}/>
+      <Breadcrumb heading={"Explore Master's in Belgium: Build Expertise and Global Career Opportunities"}/>
       <div className='py-12 px-10'>
-        <h2 className='text-2xl md:text-4xl font-aino'>Study Master's in Finland – Take the Next Step Towards Your Future</h2>
-        <p className='mt-3 text-justify text-roboto'>Finland is an excellent destination for international students looking to pursue postgraduate education in a modern, innovative and globally recognised academic environment. Known for its advanced research facilities, practical teaching methods and high-quality education system, Finland offers excellent opportunities for students seeking specialised knowledge and professional growth.</p>
-        <p className='mt-3 text-justify text-roboto'>Studying Master's in Finland for Indian students provides access to a wide range of English-taught postgraduate programmes across different academic fields. With internationally recognised qualifications, research opportunities and industry-focused learning, students can develop the expertise needed to build successful careers in an increasingly competitive global market.</p>
+        <h2 className='text-2xl md:text-4xl font-aino'>Master's Degree in Belgium</h2>
+        <p className='mt-3 text-justify text-roboto'>
+          Belgium is an attractive destination for international students looking to pursue postgraduate
+          education in Europe. With internationally recognised universities, research opportunities, and a
+          diverse academic environment, the country offers several options for students planning to
+          advance their education and career.
+        </p>
+        <p className='mt-3 text-justify text-roboto'>Master's degree programmes in Belgium help students develop specialised knowledge,
+          practical skills, and industry-related expertise in their chosen fields. Students can explore a wide
+          range of subjects, including Business Management, Engineering, Information Technology,
+          Finance, Healthcare, and Social Sciences.</p>
+          <p className='mt-3 text-justify text-roboto'>Many Belgian universities offer English-taught Master's programmes, making it easier for
+          international students to explore postgraduate education without necessarily knowing Dutch or
+          French. With quality education, international exposure, and access to the European academic
+          environment, Belgium can be a valuable choice for higher studies.</p>
         <div className='mt-10'>
-          <h2 className='text-xl md:text-2xl font-roboto font-semibold text-gray-500'>Master's Courses in Finland</h2>
-          <p className='mt-3 text-justify text-roboto'>Finnish universities offer diverse postgraduate programmes designed to combine academic knowledge, research and practical skills. Master's programmes are available at traditional research universities as well as Universities of Applied Sciences (UAS).</p>
-          <h4 className='text-md lg:text-lg font-semibold font-roboto text-gray-500 mt-5'>Popular Master's Courses in Finland</h4>
+          <h2 className='text-xl md:text-2xl font-roboto font-semibold text-gray-500'>Master's Courses in Belgium</h2>
+          <p className='mt-3 text-justify text-roboto'>Master's courses in Belgium generally take 1 to 2 years to complete, depending on the
+            university, programme, and specialisation. Most programmes carry 60 or 120 ECTS credits and
+            combine advanced academic learning with research, practical projects, and a final dissertation
+            or thesis.</p>
+          <p className='mt-3 text-justify text-roboto'>Students can choose from English, Dutch, or French-taught programmes, depending on the institution and course requirements.</p>
+          <h4 className='text-md lg:text-lg font-semibold font-roboto text-gray-500 mt-5'>Popular Master's Courses</h4>
+          <p className='mt-3 text-justify text-roboto'>Students planning to study in Belgium can explore several postgraduate specialisations, including:</p>
           <ul className='mt-2 space-y-2'>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Business Administration (MBA)</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;International Business and Management</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Computer Science and Information Technology</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Master of Business Administration (MBA)</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;International Business</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Business Management</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Computer Science</li>
             <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Data Science and Artificial Intelligence</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Software Engineering</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Mechanical and Electrical Engineering</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Engineering and Technology</li>
             <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Finance and Accounting</li>
             <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Economics</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Healthcare and Public Health</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Environmental Sciences</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Renewable Energy and Sustainability</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;International Relations</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Public Health</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Biomedical Sciences</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Pharmaceutical Sciences</li>
             <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Logistics and Supply Chain Management</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Tourism and Hospitality Management</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Environmental Sciences</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Communication and Media Studies</li>
           </ul>
-          <p className='mt-3 text-justify text-roboto text-md lg:text-base'>Most university Master's programmes are typically two years long. UAS Master's programmes may have different durations and admission requirements.</p>
         </div>
         <div className='mt-10'>
-          <h2 className='text-xl md:text-2xl font-roboto text-gray-500 font-semibold'>Eligibility Requirements to Study Master's in Finland</h2>
-          <p className='text-justify text-roboto text-md lg:text-base'>Indian students planning to pursue a postgraduate degree in Finland must fulfil the academic and programme-specific admission requirements.</p>
-          <h5 className='text-md lg:text-lg font-semibold font-roboto text-gray-500 mt-5'>General eligibility requirements include:</h5>
+          <h2 className='text-xl md:text-2xl font-roboto text-gray-500 font-semibold'>Eligibility Requirements</h2>
+          <p className='text-justify text-roboto text-md lg:text-base'>Students applying for a Master's course in Belgium generally need to meet the following requirements:</p>
           <ul className='mt-2 space-y-2'>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;●	A recognised Bachelor's degree from an accredited higher education institution.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;●	Academic transcripts and degree certificates</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;●	Valid passport.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;●	English language proficiency through IELTS, TOEFL, PTE or other accepted qualifications, where required.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Good job and career opportunities in Europe</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;●	Relevant academic background or previous studies related to the selected Master's programme.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;●	CV, motivation letter, portfolio or work experience, where required.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp; A recognised Bachelor's degree from an accredited institution.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp; An academic background relevant to the selected Master's programme.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp; Academic transcripts and degree certificates.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp; Proof of English, Dutch, or French language proficiency, depending on the programme.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp; A valid passport.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp; Updated CV or resume, if required.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp; Statement of Purpose or motivation letter, where applicable.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp; Letters of recommendation or additional documents, depending on university requirements.</li>
           </ul>
-          <p className='mt-3 text-justify text-roboto text-md lg:text-base'><strong>Important:</strong> Master's programmes at Finnish Universities of Applied Sciences generally require at least two years of relevant work experience gained after completing the qualifying Bachelor's degree. Traditional university Master's programmes have different admission criteria.</p>
+          <p className='mt-3 text-justify text-roboto text-md lg:text-base'>Some universities may also ask for entrance tests, work experience, a portfolio, or additional academic qualifications for selected programmes.</p>
+          <p className='mt-3 text-justify text-roboto text-md lg:text-base'><strong>Important:</strong> Admission requirements differ between universities and study programmes. Students with an Indian Bachelor's degree should check the university's qualification recognition and subject-specific eligibility criteria before applying.</p>
         </div>
         <div className='mt-10'>
-            <h2 className='text-xl md:text-2xl font-roboto text-gray-500'>Why Choose a Master's Degree in Finland?</h2>
+            <h2 className='text-xl md:text-2xl font-roboto text-gray-500'>Why Choose a Master's Degree in Belgium?</h2>
             <p className='text-justify text-roboto text-md lg:text-base'>Finland offers a combination of academic excellence, innovative learning and international exposure, making it an attractive destination for postgraduate studies.</p>
             <ul className='mt-5 space-y-2'>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>Internationally Recognised Degrees:</strong> Gain qualifications from respected Finnish higher education institutions.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>English-Taught Programmes:</strong> Explore postgraduate courses available in English across various disciplines</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>Research and Innovation:</strong> Access modern research facilities and technology-driven learning environments.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>Practical Education:</strong> Develop industry-relevant skills through projects, research and practical assignments.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>Scholarship Opportunities:</strong> Apply for university-specific scholarships and tuition fee waivers.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>International Exposure:</strong> Connect with students, researchers and professionals from different countries.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>Career Development:</strong> Build specialised knowledge and professional skills for future opportunities.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>Internationally Recognised Education:</strong> Earn a European qualification from established higher education institutions.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>English-Taught Programmes:</strong> Explore postgraduate courses available in English across various academic fields.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>Research Opportunities:</strong> Gain exposure to research projects, innovation, and advanced academic facilities.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>Specialised Learning:</strong> Develop subject-specific knowledge and practical skills for your chosen career.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>Multicultural Environment:</strong> Study alongside students from different countries and experience an international campus culture.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>European Exposure:</strong> Benefit from Belgium's location and connections with major European academic and business networks.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>Industry Connections:</strong> Explore opportunities for professional networking, projects, and internships where available.</li>
+            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;<strong>Career Development:</strong> Build advanced knowledge and skills that can support your long-term professional goals.</li>
             </ul>
-        </div>
-        <div className='mt-10'>
-          <h2 className='text-xl md:text-2xl font-roboto text-gray-500'>Tuition Fees and Scholarships for Master's in Finland</h2>
-          <p className='text-justify text-roboto text-md lg:text-base mt-3'>For non-EU/EEA students, tuition fees generally apply to English-taught Master's programmes in Finland.</p>
-          <p className='mt-3 text-justify text-roboto text-md lg:text-base'>The annual tuition fees typically range from €9,000 to €20,000, depending on the university and selected programme.</p>
-          <p className='mt-3 text-justify text-roboto text-md lg:text-base'>Many Finnish universities offer scholarships or tuition fee waivers to eligible international students. These scholarships are competitive and generally cover part or all of the tuition fees rather than living expenses.</p>
-          <p className='mt-3 text-justify text-roboto text-md lg:text-base'>Students should also plan for accommodation, food, transportation, health insurance and other personal expenses while studying in Finland.</p>
-        </div>
-        <div className='mt-10'>
-          <h2 className='text-xl md:text-2xl font-roboto text-gray-500'>How to Apply for a Master's Degree in Finland?</h2>
-          <p className='mt-3 text-justify text-roboto text-md lg:text-base'>The admission process for Finnish universities involves several important steps:</p>
-          <ul className='mt-3 space-y-2'>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;1.	Choose Your Programme: Explore Master's courses according to your Bachelor's background and career goals.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;2.	Select a University: Compare universities and Universities of Applied Sciences offering your preferred programme</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;3.	Check Eligibility: Review academic qualifications, English language requirements and work experience criteria.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;4.	Prepare Documents: Arrange degree certificates, transcripts, passport, CV and other required documents.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;5.	Submit Your Application: Apply through Studyinfo.fi or the university's designated application portal.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;6.	Complete Admission Requirements: Attend interviews or submit additional documents if required.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;7.	Accept Your Offer: Follow the university's instructions after receiving an admission decision.</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;8.	Apply for a Residence Permit: Prepare your documents and apply for a Finnish residence permit for studies.</li>
-          </ul>
-          <p className='mt-3 text-justify text-roboto text-md lg:text-base'>Application periods and admission requirements vary between universities, so early planning is recommended.</p>
-        </div>
-        <div className="mt-10">
-           <h2 className='text-xl md:text-2xl font-roboto text-gray-500'>Study in Finland Consultants – Get Expert Guidance from Indo European</h2>
-           <p className='mt-3 text-justify text-roboto text-md lg:text-base'>Choosing the right university and postgraduate programme can be challenging, especially when planning to study abroad. Professional guidance can help students understand admission requirements and make informed academic decisions.</p>
-           <p className='mt-3 text-justify text-roboto text-md lg:text-base'>At <Link href="https://www.indoeuropean.in" className="font-semibold font-roboto hover:underline">Indo European</Link>, we assist students planning to pursue a Master's degree in Finland with:</p>
-           <ul className='mt-5 space-y-2'>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Academic profile evaluation and course selection</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;University shortlisting and admission guidance</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Eligibility assessment and application assistance</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;IELTS, PTE and other English language test preparation</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Documentation and application support</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Scholarship and tuition fee guidance</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Student residence permit guidance</li>
-            <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Pre-departure assistance</li>
-           </ul>
-           <p className='mt-3 text-justify text-roboto text-md lg:text-base'>If you are searching for experienced Study in Finland consultants, a reliable Finland education consultancy or professional Finland study abroad consultants in India, Indo European can help you explore suitable postgraduate study options based on your academic profile and future ambitions.</p>
-        </div>
-        <div className="mt-10">
-           <h2 className='text-xl md:text-2xl font-roboto text-gray-500'>Take Your Career Further with a Master's in Finland!</h2>
-           <p className='mt-3 text-justify text-roboto text-md lg:text-base'>A Master's degree in Finland can be an important step towards gaining advanced knowledge, international exposure and professional skills. Explore your postgraduate options and take the next step towards achieving your academic and career ambitions.</p>
-           <p className='mt-3 text-justify text-roboto text-md lg:text-base'>Choose Your Master's Programme. Explore Finnish Universities. Build Your Global Future.</p>
-           <p className='mt-3 text-justify text-roboto text-md lg:text-base font-semibold'>Book Your Free Study in Finland Consultation with Indo European Today!</p>
+            <p className='mt-5 text-justify text-roboto text-md lg:text-base'>A Master's degree in Belgium can be a valuable step towards gaining specialised expertise, international exposure, and a stronger academic profile. From choosing the right specialisation to understanding university admission requirements, every decision plays an important role in your postgraduate journey.</p>
+            <p className='mt-3 text-justify text-roboto text-md lg:text-base'>Planning to pursue a Master's degree in Belgium? Experienced Belgium Study Abroad Consultants can help you shortlist universities, explore suitable programmes, prepare applications, and understand student visa requirements. With the right Belgium Study Abroad Consultancy and professional Study Abroad Consultancy support, you can make informed decisions about your European education plans.</p>
+            <p className='mt-3 text-justify text-roboto text-md lg:text-base'>Helping students achieve their dream of studying in Belgium with expert guidance on university admissions, student visas, scholarships, and career opportunities.</p>
         </div>
         <div className="flex justify-end items-end">
             <Link href="/study/admission" className="text-blue-500 font-roboto hover:underline">Read about Admission <FaArrowRightLong className="inline-block"/></Link>
