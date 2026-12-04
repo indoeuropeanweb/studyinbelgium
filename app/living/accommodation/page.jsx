@@ -115,77 +115,100 @@ const page = () => {
 
   return (
     <>
-        <Breadcrumb heading={"Living​‍​‌‍​‍‌ Arrangements for Indian Students in Finland"}/>
+        <Breadcrumb heading={"Living​‍​‌‍​‍‌ Arrangements for Indian Students in Belgium"}/>
         <div className='px-5 py-10'>
           <div className='grid grid-cols-1 md:grid-cols-2 gap-5 justify-center items-center'>
           <div>
-          <h2 className='text-2xl md:text-4xl font-aino'>Find Your Home Away from Home in Finland</h2>
-          <p className='text-md lg:text-base font-roboto mt-3 text-justify'>Finland offers different accommodation options for international students, making it easier to find a place that matches their budget and lifestyle. Students can choose from university student housing, shared apartments, student residences and private rental apartments in cities such as Helsinki, Tampere, Turku and Oulu.<br />
-            Student accommodation in Finland is generally more affordable through student housing foundations than private rental properties. Most student apartments provide essential facilities and convenient access to universities, public transport and nearby amenities.</p>
+          <h2 className='text-2xl md:text-4xl font-aino'>New Country, New Keys: Find Your Home in Belgium</h2>
+          <p className='text-md lg:text-base font-roboto mt-3 text-justify'>Belgium offers different accommodation options for international students, making it easier to find housing according to individual budgets, preferences, and university locations. Students can choose from university residences, private student rooms, shared apartments, and private rental properties in cities such as Brussels, Leuven, Antwerp, Ghent, and Liège.<br />
+           Many universities provide accommodation services or guidance to help international students find suitable housing. However, university rooms can be limited, so students should start searching well before their arrival.
+           <br />
+           Whether you prefer living close to campus or sharing an apartment with fellow students, Belgium offers different ways to enjoy a comfortable student lifestyle.
+           </p>
             </div>
             <div className=''>
                <Image width={420} height={320} className="rounded-md" src="/images/living/accommodation/accommodation.webp" alt="accommodation options for indian students in finland" />
             </div>
             </div>
             <div className='mt-5'>
-              <h4 className='font-roboto text-xl md:text-2xl text-gray-500'>Student Accommodation in Finland</h4>
+              <h4 className='font-roboto text-xl md:text-2xl text-gray-500'>Student Accommodation Options in Belgium</h4>
               <p className='text-md lg:text-base font-roboto mt-3 text-justify'>
-                Finding suitable accommodation is an important part of preparing for student life in Finland. International students should consider their university location, monthly budget, room facilities and transportation options before choosing a place to stay.
-                <br />
-                <br />
-                Accommodation costs vary depending on the city, type of housing and facilities available. A single room in a shared student apartment typically costs around €200–€380 per month.
+                Finding suitable accommodation is an important part of preparing to study in Belgium. International students generally select housing based on their budget, location, rental period, facilities, and distance from their university.
               </p>
-            </div>
-            <div className='mt-5'>
-              <h4 className='font-roboto text-xl md:text-2xl text-gray-500'>Popular Accommodation Options for Students</h4>
-              <div className='mt-5'>
-                <h5 className='font-roboto text-lg md:text-xl text-gray-500'>University Student Housing</h5>
-                <p className='mt-2 font-roboto text-md lg:text-base text-justify'>Many Finnish cities have student housing foundations that provide affordable accommodation to university students. These apartments are a popular choice among international students.</p>
-                <p className='mt-3 font-roboto text-md lg:text-base font-medium'>Common facilities include:</p>
-                <ul className='space-y-2 mt-2'>
-                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Furnished or unfurnished rooms</li>
-                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Shared kitchen and bathroom facilities</li>
-                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Study and storage spaces</li>
+              <ul className='mt-3 space-y-3'>
+                <li>
+                  <h6 className='font-roboto text-lg md:text-xl'>1. University Dormitories and Residences</h6>
+                  <p className='text-md lg:text-base font-roboto mt-2 text-justify'>Many Belgian universities offer student residences or help international students find accommodation through their housing services. These residences are a convenient option, especially for students moving to Belgium for the first time.</p>
+                  <p className='text-md lg:text-base font-roboto mt-2 text-justify'>Common facilities may include:</p>
+                  <ul className='space-y-2 mt-2'>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Furnished single or shared rooms</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Study desk and storage space</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Shared kitchen facilities</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Internet access</li>
                     <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Laundry facilities</li>
-                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Internet access (depending on the property)</li>
-                </ul>
-                <p className='font-roboto text-md lg:text-base my-5 text-justify'>Student housing also provides opportunities to connect with other students and become part of the university community.</p>
-              </div>
-              <div className='mt-5'>
-                <h5 className='font-roboto text-lg md:text-xl text-gray-500'>Shared Apartments</h5>
-                <p className='mt-2 font-roboto text-md lg:text-base text-justify'>Shared apartments are a popular option for students who want to manage their living expenses while enjoying a comfortable lifestyle.</p>
-                <p className='mt-3 font-roboto text-md lg:text-base text-justify'>Shared accommodation may include:</p>
-                <ul className='space-y-2 mt-2'>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Common living and recreation areas</li>
+                  </ul>
+                  <p className='text-md lg:text-base font-roboto mt-2 text-justify'>Living in a university residence allows students to meet people from different countries, make friends, and become part of the campus community.</p>
+                </li>
+                <li>
+                  <h6 className='font-roboto text-lg md:text-xl'>2. Private Student Rooms (Kot)</h6>
+                  <p className='text-md lg:text-base font-roboto mt-2 text-justify'>A kot is a popular type of student accommodation in Belgium. It usually refers to a private student room in a shared house or building, where students have their own bedroom and share facilities such as the kitchen, bathroom, or living area.</p>
+                  <p className='text-md lg:text-base font-roboto mt-2 text-justify'>Common features include:</p>
+                  <ul className='space-y-2 mt-2'>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Private furnished bedroom</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Shared kitchen and bathroom</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Internet connection</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Access to common areas</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Convenient locations near universities</li>
+                  </ul>
+                  <p className='text-md lg:text-base font-roboto mt-2 text-justify'>Kots are popular among students who want independent living while staying connected to the student community.</p>
+                </li>
+                <li>
+                  <h6 className='font-roboto text-lg md:text-xl'>3. Shared Apartments</h6>
+                  <p className='text-md lg:text-base font-roboto mt-2 text-justify'>Shared apartments are suitable for students who prefer a social living environment and want to divide rental expenses with others.</p>
+                  <p className='text-md lg:text-base font-roboto mt-2 text-justify'>These accommodations may include:</p>
+                  <ul className='space-y-2 mt-2'>
                     <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Private or shared bedrooms</li>
-                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Common kitchen and dining areas</li>
-                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Shared living spaces</li>
-                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Bathroom facilities</li>
-                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Internet and other utilities, depending on the rental agreement</li>
-                </ul>
-                <p className='font-roboto text-md lg:text-base my-5 text-justify'>Sharing an apartment with other students can help reduce monthly accommodation expenses.</p>
-              </div>
-            </div>
-            <div className='mt-5'>
-              <h4 className='font-roboto text-xl md:text-2xl text-gray-500'>Private Apartments</h4>
-              <p className='font-roboto text-md lg:text-base mt-3 text-justify'>Students who prefer privacy and independence can choose private rental apartments. These properties offer more personal space and flexibility but generally cost more than student housing.</p>
-              <p className='font-roboto text-md lg:text-base mt-3 text-justify'>Private apartments are available across major Finnish cities, with rental prices depending on the location, apartment size and facilities.</p>
-            </div>
-            <div className="mt-10">
-              <h4 className='font-roboto text-xl md:text-2xl text-gray-500'>Tips for Finding Student Accommodation in Finland</h4>
-              <ul className='mt-3 space-y-2'>
-                <li className="font-roboto text-md lg:text-base"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Start your accommodation search as soon as you receive your admission confirmation</li>
-                <li className="font-roboto text-md lg:text-base"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Apply through local student housing foundations.</li>
-                <li className="font-roboto text-md lg:text-base"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Compare rental prices and facilities before making a decision.</li>
-                <li className="font-roboto text-md lg:text-base"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Check the rental agreement and deposit requirements carefully.</li>
-                <li className="font-roboto text-md lg:text-base"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Confirm whether electricity, water and internet are included in the rent.</li>
-                <li className="font-roboto text-md lg:text-base"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Choose accommodation with convenient access to your university and public transport.</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Shared kitchen and dining space</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Living room</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Internet connection</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Shared utility expenses</li>
+                  </ul>
+                  <p className='text-md lg:text-base font-roboto mt-2 text-justify'>Sharing an apartment with fellow students can help manage accommodation costs and create opportunities to build friendships.</p>
+                </li>
+                <li>
+                  <h6 className='font-roboto text-lg md:text-xl'>4. Private Apartments and Studios</h6>
+                  <p className='text-md lg:text-base font-roboto mt-2 text-justify'>Students looking for more privacy may choose a private apartment or studio. These options offer personal space and greater independence but are generally more expensive than shared accommodation.</p>
+                  <p className='text-md lg:text-base font-roboto mt-2 text-justify'>Before renting, students should:</p>
+                  <ul className='space-y-2 mt-2'>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Start their accommodation search early.</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Compare rental options near their university.</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Check the rental agreement and deposit requirements</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Confirm whether utilities and internet are included.</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Understand the rental period and cancellation conditions</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Check public transport connections and nearby facilities.</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Verify the landlord and property before making payments.</li>
+                  </ul>
+                </li>
               </ul>
             </div>
-            <div className="mt-10">
-              <h4 className='font-roboto text-xl md:text-2xl text-gray-500'>Comfortable Student Living in Finland</h4>
-              <p className='font-roboto text-md lg:text-base mt-3 text-justify'>Finland offers international students a range of accommodation options to suit different budgets and living preferences. Planning your housing arrangements early can make your transition to student life easier and more comfortable.</p>
-              <p className='font-roboto text-md lg:text-base mt-3 text-justify'>With the right accommodation and proper preparation, students can enjoy a convenient living experience while focusing on their academic goals in Finland.</p>
-              <p className='font-roboto text-md lg:text-base mt-3 text-justify'>Planning to study in Finland? Get expert guidance on university admissions, accommodation, student visas and your study abroad journey.</p>
+            <div className='mt-5'>
+              <h4 className='font-roboto text-xl md:text-2xl text-gray-500'>Accommodation Costs in Belgium</h4>
+              <div className='mt-5'>
+                <ul className='space-y-2 mt-2'>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Student rooms in Flanders and Brussels: Around €450–€600 per month.</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;University residences in French-speaking Belgium: Around €350 per month at some institutions.</li>
+                    <li className="text-md lg:text-base font-roboto"><IoIosArrowForward className='inline-block size-5 text-primary'/>&nbsp;Private accommodation in French-speaking Belgium: Some options average around €590 per month, including utilities.</li>
+                </ul>
+                <p className='font-roboto text-md lg:text-base my-5 text-justify'>These are indicative figures, not guaranteed rental prices. Students should check current rates and confirm whether electricity, heating, water, and internet are included in the rent.</p>
+              </div>
+              <div className='mt-5'>
+                <h4 className='font-roboto text-xl md:text-2xl text-gray-500'>Comfortable Student Living in Belgium</h4>
+                <p className='mt-2 font-roboto text-md lg:text-base text-justify'>Belgium offers international students a multicultural environment, well-connected public transport, and access to essential facilities. Choosing suitable accommodation can make it easier to manage daily routines, attend university, and explore student life.</p>
+                <p className='mt-3 font-roboto text-md lg:text-base text-justify'>Universities often provide housing guidance through their international offices or accommodation departments. Students are encouraged to contact their chosen institution before making private rental arrangements.</p>
+                <p className='mt-3 font-roboto text-md lg:text-base text-justify'>Planning to study in Belgium? Experienced Belgium Study Abroad Consultants can help you understand accommodation options, explore university housing information, and prepare for your move. With the right Belgium Study Abroad Consultancy, you can plan your student journey with greater confidence.</p>
+                <p className='mt-3 font-roboto text-md lg:text-base text-justify'>Helping students move closer to their dream of studying in Belgium with expert guidance on university admissions, student visas, scholarships, and accommodation planning through trusted Study Abroad Consultancy support.</p>
+              </div>
             </div>
           <div className="flex justify-end items-end mt-5">
                <Link href="/living/living-costs" className="text-blue-500 font-roboto hover:underline">Read about living costs <FaArrowRightLong className="inline-block"/></Link>

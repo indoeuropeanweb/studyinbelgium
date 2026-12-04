@@ -228,7 +228,7 @@ const page = () => {
           <p className='text-md lg:text-base font-roboto text-justify font-semibold mt-5'>Explore Belgium. Experience Europe. Build Your Future!</p>
         </div>
         <div className="flex justify-end items-end mt-5">
-            <Link href="/finland/economy" className="text-blue-500 font-roboto hover:underline">Read about economy <FaArrowRightLong className="inline-block"/></Link>
+            <Link href="/belgium/economy" className="text-blue-500 font-roboto hover:underline">Read about economy <FaArrowRightLong className="inline-block"/></Link>
         </div>
       </div>
       <script

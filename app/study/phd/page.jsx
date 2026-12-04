@@ -36,10 +36,10 @@ export const metadata = {
       "Explore the Finland admission process for Indian students. Learn about eligibility, university applications, required documents, admission requirements and important deadlines.",
     images: [
       {
-        url: "https://www.studyinfinland.in/images/study/finland-01.webp",
+        url: "https://www.studyinbelgium.in/images/study/belgium-01.webp",
         width: 1200,
         height: 630,
-        alt: "PhD Programs in Finland",
+        alt: "PhD Programs in Belgium",
       },
     ],
     locale: "en_US",
@@ -52,7 +52,7 @@ export const metadata = {
     description:
       "Explore the Finland admission process for Indian students. Learn about eligibility, university applications, required documents, admission requirements and important deadlines.",
     images: [
-      "https://www.studyinfinland.in/images/study/finland-01.webp",
+      "https://www.studyinbelgium.in/images/study/belgium-01.webp",
     ],
   },
 }
@@ -65,25 +65,25 @@ const page = () => {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://www.studyinfinland.in/#organization",
-      name: "Study in Finland",
-      url: "https://www.studyinfinland.in",
+      "@id": "https://www.studyinbelgium.in/#organization",
+      name: "Study in Belgium",
+      url: "https://www.studyinbelgium.in",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.studyinfinland.in/images/logos/logo.webp",
+        url: "https://www.studyinbelgium.in/images/logos/logo.webp",
       },
     },
     {
       "@type": "WebPage",
       "@id":
-        "https://www.studyinfinland.in/study/phd/#webpage",
+        "https://www.studyinbelgium.in/study/phd/#webpage",
       url:
-        "https://www.studyinfinland.in/study/phd/",
-      name: "Finland Admission Process for Indian Students | 2027 Guide",
+        "https://www.studyinbelgium.in/study/phd/",
+      name: "Belgium Admission Process for Indian Students | 2027 Guide",
       description:
-        "Explore the Finland admission process for Indian students. Learn about eligibility, university applications, required documents, admission requirements and important deadlines.",
+        "Explore the Belgium admission process for Indian students. Learn about eligibility, university applications, required documents, admission requirements and important deadlines.",
       isPartOf: {
-        "@id": "https://www.studyinfinland.in/#website",
+        "@id": "https://www.studyinbelgium.in/#website",
       },
       inLanguage: "en",
     },
@@ -94,20 +94,20 @@ const page = () => {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://www.studyinfinland.in/",
+          item: "https://www.studyinbelgium.in/",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Study",
-          item: "https://www.studyinfinland.in/study/",
+          item: "https://www.studyinbelgium.in/study/",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "PhD",
           item:
-            "https://www.studyinfinland.in/study/phd/",
+            "https://www.studyinbelgium.in/study/phd/",
         },
       ],
     },
@@ -116,15 +116,15 @@ const page = () => {
 
   return (
     <>
-      <Breadcrumb heading={"Study PhD Programs in Finland"}/>
+      <Breadcrumb heading={"Study PhD Programs in Belgium"}/>
       <div className='py-12 px-10'>
-        <h2 className='text-2xl md:text-4xl font-aino'>PhD in Finland – Where Knowledge Creates New Possibilities</h2>
-        <p className='mt-3 text-justify text-roboto'>What if your ideas could contribute to the future of science, technology and innovation? Finland offers an inspiring environment for students who want to go beyond traditional education and explore new possibilities through research.</p>
-        <p className='mt-3 text-justify text-roboto'>With internationally recognised universities, advanced research infrastructure and strong academic communities, Finland is an excellent destination for Indian students pursuing doctoral studies. From artificial intelligence and engineering to healthcare, sustainability and social sciences, Finnish universities provide opportunities to investigate complex challenges and develop new knowledge.</p>
-        <p className='mt-3 text-justify text-roboto'>A PhD in Finland is not just another academic qualification. It is an opportunity to work independently, collaborate with experienced researchers and make a meaningful contribution to your chosen field.</p>
+        <h2 className='text-2xl md:text-4xl font-aino'>PhD in Belgium – Where Knowledge Creates New Possibilities</h2>
+        <p className='mt-3 text-justify text-roboto'>What if your ideas could contribute to the future of science, technology and innovation? Belgium offers an inspiring environment for students who want to go beyond traditional education and explore new possibilities through research.</p>
+        <p className='mt-3 text-justify text-roboto'>With internationally recognised universities, advanced research infrastructure and strong academic communities, Belgium is an excellent destination for Indian students pursuing doctoral studies. From artificial intelligence and engineering to healthcare, sustainability and social sciences, Belgian universities provide opportunities to investigate complex challenges and develop new knowledge.</p>
+        <p className='mt-3 text-justify text-roboto'>A PhD in Belgium is not just another academic qualification. It is an opportunity to work independently, collaborate with experienced researchers and make a meaningful contribution to your chosen field.</p>
         <div className='mt-10'>
           <h2 className='text-xl md:text-2xl font-roboto text-[#5d5b5b]'>Discover Research Opportunities Across Different Fields</h2>
-          <p className='mt-3 text-justify text-roboto'>Finnish universities offer doctoral research opportunities across a wide range of academic disciplines. Students can explore research topics that align with their previous qualifications, interests and long-term ambitions.</p>
+          <p className='mt-3 text-justify text-roboto'>Belgian universities offer doctoral research opportunities across a wide range of academic disciplines. Students can explore research topics that align with their previous qualifications, interests and long-term ambitions.</p>
           <p className='mt-3 text-justify text-roboto'>Some popular research areas include:</p>
           <ul className='mt-5 space-y-2'>
             <li className="text-md lg:text-base font-roboto text-justify"><IoIosArrowForward className='size-6 inline-block text-primary'/>&nbsp;Artificial Intelligence and Machine Learning</li>

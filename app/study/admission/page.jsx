@@ -26,15 +26,15 @@ export const metadata = {
   type: "website",
   locale: "en_US",
   url: "https://www.studyinbelgium.in/study/admission/",
-  siteName: "Study in Finland",
+  siteName: "Study in Belgium",
   title:
-    "Finland University Admission Process for Indian Students",
+    "Belgium University Admission Process for Indian Students",
   description:
-    "Apply to Finnish universities with expert guidance on intakes and admission steps for Indian students. Contact us to start your journey!",
+    "Apply to Belgian universities with expert guidance on intakes and admission steps for Indian students. Contact us to start your journey!",
   images: [
     {
-      url: "https://www.studyinbelgium.in/images/study/finland-01.webp",
-      alt: "Study in Finland Admission",
+      url: "https://www.studyinbelgium.in/images/study/belgium-01.webp",
+      alt: "Study in Belgium Admission",
     },
   ],
 },
@@ -48,7 +48,7 @@ const page = () => {
     {
       "@type": "Organization",
       "@id": "https://www.studyinbelgium.in/#organization",
-      name: "Study in Finland",
+      name: "Study in Belgium",
       url: "https://www.studyinbelgium.in",
       logo: {
         "@type": "ImageObject",
@@ -60,9 +60,9 @@ const page = () => {
       "@id":
         "https://www.studyinbelgium.in/study/admission/#webpage",
       url: "https://www.studyinbelgium.in/study/admission/",
-      name: "Study in Finland Admission",
+      name: "Study in Belgium Admission",
       description:
-        "Apply to Finnish universities with expert guidance on intakes and admission steps for Indian students. Contact us to start your journey!",
+        "Apply to Belgian universities with expert guidance on intakes and admission steps for Indian students. Contact us to start your journey!",
       isPartOf: {
         "@id": "https://www.studyinbelgium.in/#website",
       },
@@ -119,9 +119,11 @@ const page = () => {
                 With proper planning and the right guidance, students can make their application process more organised and take their first step towards studying in Europe.
                 </p>
                 <div className="mt-10">
-                  <h4 className="text-xl md:text-2xl font-roboto text-gray-500">1. Explore Universities and Programmes</h4>
-                  <p className="text-md lg:text-base font-roboto mt-2">Start by selecting a university and programme that match your academic background, interests, and future career goals. Belgium offers courses in Business, Engineering, Information Technology, Healthcare, Finance, Management, and many other fields.</p>
                   <ul className="space-y-4 mt-5">
+                    <li>
+                        <h5 className="text-lg font-roboto font-semibold">1. Explore Universities and Programmes</h5>
+                        <p className="text-md font-inter">Start by selecting a university and programme that match your academic background, interests, and future career goals. Belgium offers courses in Business, Engineering, Information Technology, Healthcare, Finance, Management, and many other fields.</p>
+                    </li>
                     <li>
                         <h5 className="text-lg font-roboto font-semibold">2. Check Admission Requirements</h5>
                         <p className="text-md font-inter">Every university and programme has specific eligibility criteria. Review academic qualifications, subject requirements, language proficiency, and any additional admission conditions before applying.

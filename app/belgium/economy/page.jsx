@@ -292,7 +292,7 @@ const page = () => {
            <p className='text-md lg:text-base font-roboto mt-2'>Study in Belgium with expert support for admissions, student visas, scholarships, and future opportunities.</p>
         </div>
         <div className="flex justify-end items-end">
-            <Link href="/finland/culture" className="text-blue-500 font-roboto hover:underline">Read about culture <FaArrowRightLong className="inline-block"/></Link>
+            <Link href="/belgium/culture" className="text-blue-500 font-roboto hover:underline">Read about culture <FaArrowRightLong className="inline-block"/></Link>
         </div>
       </div>
       <script
