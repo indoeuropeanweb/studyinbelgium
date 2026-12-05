@@ -64,105 +64,105 @@ const page = () => {
 const faqData = [
   {
     "id": 1,
-    "question": "1. Why should Indian students choose Finland for higher education?",
-    "answer": "Finland is a popular study destination known for its high-quality education system, modern teaching methods and excellent research facilities. It offers internationally recognised degrees, English-taught programmes, a safe living environment and opportunities to gain international work experience."
+    "question": "1. Can I study in Belgium without IELTS?",
+    "answer": "Yes, some Belgian universities may accept students without IELTS if they meet alternative English language requirements. Depending on the institution, students may provide a Medium of Instruction (MOI) certificate or other accepted proof of English proficiency."
   },
   {
     "id": 2,
-    "question": "2. Can Indian students study in Finland in English?",
-    "answer": "Yes, Indian students can pursue bachelor's and master's degrees in English at Finnish universities and Universities of Applied Sciences (UAS). Finland offers around 600 English-taught degree programmes across various academic fields."
+    "question": "2. Can I study in Belgium after 12th?",
+    "answer": "Yes, Indian students can apply for Bachelor's degree programmes in Belgium after completing Class 12. Admission depends on academic qualifications, subject requirements, language proficiency, and the eligibility criteria of the selected university."
   },
   {
     "id": 3,
-    "question": "3. What are the admission requirements to study in Finland?",
-    "answer": "For bachelor's programmes, students generally need a recognised Class 12 qualification. For master's programmes, a relevant bachelor's degree is required. Depending on the course and university, students may also need English proficiency test scores, entrance examination results or work experience."
+    "question": "3. Is Belgium a good country for Indian students?",
+    "answer": "Yes, Belgium is an attractive destination for Indian students because of its quality education, internationally recognised universities, multicultural environment, English-taught programmes, and European exposure."
   },
   {
     "id": 4,
-    "question": "4. What is the minimum percentage required to study in Finland?",
-    "answer": "The minimum academic percentage depends on the university, course and admission criteria. Students must have the required academic qualifications and meet the specific eligibility conditions of their selected programme."
+    "question": "4. What is the cost of studying in Belgium for Indian students?",
+    "answer": "The cost of studying in Belgium depends on the university, course, and region. For non-EU students, tuition fees in Flanders and Brussels can range from approximately €1,200 to €8,000 per academic year for 2025–2026. Fees may differ in French-speaking Belgium and at individual institutions."
   },
   {
     "id": 5,
-    "question": "5. Is IELTS mandatory to study in Finland?",
-    "answer": "IELTS is not mandatory for every university in Finland. However, many English-taught programmes require proof of English proficiency through IELTS, TOEFL, PTE or other accepted qualifications. Requirements and possible exemptions vary between universities."
+    "question": "5. How much does it cost to live in Belgium as a student?",
+    "answer": "International students generally need around €700–€1,000 per month for living expenses, depending on the city and lifestyle. Accommodation, food, transportation, health insurance, and personal expenses make up the major costs."
   },
   {
     "id": 6,
-    "question": "6. What is the IELTS score required for Finnish universities?",
-    "answer": "Most Finnish universities set their own English language requirements. The required IELTS score commonly varies by programme and institution. Students should check the minimum overall band score and individual section requirements before applying."
+    "question": "6. Can international students work while studying in Belgium?",
+    "answer": "Yes, eligible non-EU international students can work while studying in Belgium. In Flanders and Brussels, students with valid residence status can generally work up to 20 hours per week during the academic year and more during official university holidays, subject to applicable conditions."
   },
   {
     "id": 7,
-    "question": "7. How much does it cost to study in Finland for Indian students?",
-    "answer": "For Indian students, tuition fees for English-taught bachelor's and master's programmes generally range from €9,000 to €20,000 per year. Living expenses are approximately €900–€1,200 per month, depending on the city and lifestyle."
+    "question": "7. What are the admission requirements for universities in Belgium?",
+    "answer": "Admission requirements vary by university and programme. Generally, students need academic transcripts, educational certificates, a valid passport, English language proficiency proof where required, and additional documents such as an SOP, CV, or recommendation letters for selected courses."
   },
   {
     "id": 8,
-    "question": "8. Can Indian students study in Finland for free?",
-    "answer": "Most Indian students applying for English-taught bachelor's and master's programmes need to pay tuition fees. However, some universities offer scholarships and tuition fee waivers. Doctoral programmes generally do not charge tuition fees."
+    "question": "8. Is Belgium part of the Schengen Area?",
+    "answer": "Yes, Belgium is a member of the Schengen Area. Students holding a valid Belgian residence permit can travel to other Schengen countries for short visits, subject to applicable travel and immigration rules."
   },
   {
     "id": 9,
-    "question": "9. AAre scholarships available for Indian students in Finland?",
-    "answer": "Yes, several Finnish universities offer scholarships to international students, including Indian applicants. These scholarships may provide partial or full tuition fee waivers based on academic performance and university-specific eligibility criteria. Living expenses are generally not covered."
+    "question": "9. Which are the best universities in Belgium for international students?",
+    "answer": "Some popular universities in Belgium include KU Leuven, Ghent University, University of Antwerp, Vrije Universiteit Brussel, Université libre de Bruxelles, and UCLouvain. Students should compare universities based on their preferred courses, admission criteria, and academic interests."
   },
   {
     "id": 10,
-    "question": "10. When are the intakes available in Finland?",
-    "answer": "Finnish universities generally offer two main admission periods: Autumn and Spring. The Autumn intake usually begins in August or September, while some universities offer programmes starting in January. Application deadlines vary by university and course."
+    "question": "10. What intakes are available in Belgium?",
+    "answer": "The main academic intake in Belgium is generally in September. Some universities and programmes may also offer a February intake. Availability depends on the institution and selected course, so students should check application deadlines in advance."
   },
   {
     "id": 11,
-    "question": "11. How can Indian students apply to Finnish universities?",
-    "answer": "Indian students can apply to Finnish universities through the official Studyinfo.fi portal or directly through university application portals, depending on the programme. The process generally involves selecting a course, checking eligibility, submitting academic documents, paying applicable application fees and completing any required entrance examinations or interviews."
+    "question": "11. Can I get a scholarship in Belgium?",
+    "answer": "Yes, international students can explore different scholarship opportunities in Belgium. These include university scholarships, merit-based awards, and government-funded programmes such as the Master Mind Scholarship and other eligible international scholarship schemes."
   },
   {
     "id": 12,
-    "question": "12. What is the Finland student visa process for Indian students?",
-    "answer": "Indian students generally need a student residence permit to study in Finland for more than 90 days. After receiving university admission, students can apply through the Enter Finland online portal. They must provide their admission confirmation, proof of sufficient funds, valid health insurance and other required documents before completing identity verification."
+    "question": "12. How long does the Belgium student visa process take?",
+    "answer": "The Belgium student visa processing time varies depending on the application, documentation, and immigration authorities. Students should apply well in advance of their course commencement date and avoid making last-minute arrangements."
   },
   {
     "id": 13,
-    "question": "13. How much bank balance is required for a Finland student residence permit?",
-    "answer": "Students must demonstrate sufficient funds to cover their living expenses during their stay in Finland. The exact financial requirement is determined by the Finnish Immigration Service (Migri). Applicants should check the latest financial requirements before submitting their residence permit application."
+    "question": "13. Are degrees from Belgium recognised internationally?",
+    "answer": "Yes, degrees awarded by recognised Belgian higher education institutions are internationally valued. Belgian universities follow established European higher education standards, providing students with qualifications that can support further studies and career opportunities internationally."
   },
   {
     "id": 14,
-    "question": "14. Can Indian students work part-time while studying in Finland?",
-    "answer": "Yes, international students holding a residence permit for studies can work in Finland for an average of up to 30 hours per week. They can also work without this weekly restriction during official academic holidays when the educational institution does not provide instruction."
+    "question": "14. What are the most popular courses in Belgium?",
+    "answer": "Some popular courses among international students in Belgium include Business Management, Engineering, Computer Science, Information Technology, Biotechnology, Healthcare, Finance, International Relations, and Data Science."
   },
   {
     "id": 15,
-    "question": "15. What is the average cost of living in Finland for international students?",
-    "answer": "The average monthly living expenses in Finland are approximately €900–€1,200. These expenses generally include accommodation, food, transportation, utilities and personal costs. Living expenses may be higher in cities such as Helsinki compared to smaller Finnish cities."
+    "question": "15. Is Belgium safe for international students?",
+    "answer": "Belgium offers a welcoming and multicultural environment for international students. Cities such as Brussels, Leuven, Ghent, and Antwerp have established student communities, public transport facilities, and student support services. Students should follow normal safety precautions."
   },
   {
     "id": 16,
-    "question": "16. Can Indian students stay in Finland after completing their studies?",
-    "answer": "Yes, international students who complete their degree in Finland may apply for a residence permit to look for employment or start a business. This permit can be granted for a maximum of two years, subject to eligibility and financial requirements."
+    "question": "16. Can students stay in Belgium after graduation?",
+    "answer": "Yes, eligible non-EU graduates may apply for an orientation year residence permit, which allows them to stay in Belgium for up to 12 months after completing their studies to look for employment or establish a business, subject to immigration requirements."
   },
   {
     "id": 17,
-    "question": "17. Are there job opportunities in Finland after graduation?",
-    "answer": "Yes, international graduates can explore employment opportunities in Finland across sectors such as IT, engineering, business, healthcare and technology. Job opportunities depend on qualifications, work experience, industry demand and language skills. Learning Finnish or Swedish can improve employment prospects."
+    "question": "17. What accommodation options are available for students in Belgium?",
+    "answer": "Students in Belgium can choose from university residences, student dormitories, shared apartments, private rental properties, and student housing facilities. Accommodation availability and rental costs vary by city, so early booking is recommended."
   },
   {
     "id": 18,
-    "question": "18. Can I bring my spouse or family members to Finland while studying?",
-    "answer": "Yes, eligible international students can apply for residence permits for their family members based on family ties. Applicants must meet the applicable financial and documentation requirements set by the Finnish Immigration Service. Family members who receive the relevant residence permit generally have the right to work and study in Finland."
+    "question": "18. Do Belgian universities offer English-taught programmes?",
+    "answer": "Yes, many Belgian universities offer English-taught Bachelor's, Master's, and doctoral programmes, particularly in fields such as Business, Engineering, Technology, Science, and Management. However, programme availability depends on the university and region."
   },
   {
     "id": 19,
-    "question": "19. What are the best courses to study in Finland?",
-    "answer": "Finland offers popular courses in Information Technology, Engineering, Business Administration, Artificial Intelligence, Data Science, Nursing, Healthcare, Environmental Sciences, and Hospitality Management. The best course depends on your academic background and career goals."
+    "question": "19. Why choose Belgium for higher education?",
+    "answer": "Students choose Belgium for its quality education system, internationally recognised universities, multicultural student environment, English-taught programmes, research opportunities, and access to the wider European environment."
   },
   {
     "id": 20,
-    "question": "20. What documents are required for admission to Finnish universities?",
-    "answer": "Students generally need academic certificates and mark sheets, a valid passport, English proficiency test scores (if required), Statement of Purpose (SOP), updated CV, Letters of Recommendation, and work experience certificates (if applicable). Additional documents may vary depending on the university and programme."
+    "question": "20. How can I apply to study in Belgium from India?",
+    "answer": "Indian students can apply to Belgian universities by selecting a suitable course, checking admission requirements, preparing academic and language documents, and submitting their applications before the deadlines. After receiving admission, eligible students must complete the student visa process. Experienced Belgium Study Abroad Consultants can guide students through university selection, applications, documentation, and visa preparation."
   }
-]
+];
 
  const schemaData = {
     "@context": "https://schema.org",
@@ -261,7 +261,7 @@ const faqData = [
 
   return (
     <>
-         <Breadcrumb heading={'Frequently Asked Questions About Studying in Finland'}/>
+         <Breadcrumb heading={'Frequently Asked Questions About Studying in Belgium'}/>
          <div className='max-w-6xl mx-auto'>
             <div className='px-5 py-10'>
               <h2 className="text-2xl lg:text-3xl font-aino mb-2">Frequently Asked Questions</h2>
